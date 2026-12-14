@@ -8,7 +8,8 @@ Viviana. The email also lists every matching role still open.
 | Brand | How it is read |
 |---|---|
 | Marriott (Ritz-Carlton, St. Regis, JW Marriott, EDITION, Bulgari, Luxury Collection, W) | careers.marriott.com search pages, filtered to those brands and to Property Leadership / Sales & Marketing |
-| Four Seasons, Aman | Workday job search JSON. **Currently off:** Workday refuses requests from GitHub's servers |
+| Four Seasons | careers.fourseasons.com sitemap + job pages |
+| Aman | Workday job search JSON. **Currently off:** Workday refuses requests from GitHub's servers |
 | Rosewood | Rosewood careers (Avature) search pages |
 | Sofitel, Raffles, Fairmont, Orient Express, Emblems, Faena, Banyan Tree (Accor) | Accor vacancies sitemap + job pages (Accor's robots.txt rules out search pages) |
 | Relais & Châteaux, Auberge | SmartRecruiters public postings API |

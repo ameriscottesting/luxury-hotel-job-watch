@@ -81,14 +81,10 @@ sources:
     categories: [Property Leadership, Sales & Marketing]
 
   - name: Four Seasons
-    # Workday refuses requests from GitHub's servers (HTTP 429), so this is
-    # off until it runs somewhere else. Set to true to try again.
-    enabled: false
-    type: workday
-    host: fourseasons.wd3.myworkdayjobs.com
-    tenant: fourseasons
-    site: Search
-    public_site: https://fourseasons.wd3.myworkdayjobs.com/en-US/Search
+    # careers.fourseasons.com (Phenom) mirrors the Workday listings; Workday
+    # itself refuses GitHub's servers.
+    type: phenom_sitemap
+    sitemap_index: https://careers.fourseasons.com/us/en/sitemap_index.xml
 
   - name: Rosewood
     type: avature
