@@ -1,0 +1,138 @@
+# Daily luxury hotel job watch for Viviana.
+#
+# To add a brand, add an entry under `sources` using one of the supported
+# `type`s (see scraper/sources/__init__.py). To change which job titles count,
+# edit `roles` below.
+
+report:
+  recipients:
+    - ameriscotestings@gmail.com
+    - Viviana.calderon1113@gmail.com
+  subject_prefix: "Luxury hotel jobs"
+  timezone: America/Bogota
+
+# A job is a match when its title matches one role's `include` pattern and
+# none of the global `exclude` patterns. Patterns are case-insensitive regexes.
+roles:
+  - name: General Manager
+    include:
+      - '\bgeneral manager\b'
+      - '\bmanaging director\b'
+      - '\bdirecteur (trice )?g[ée]n[ée]ral\b'
+      - '\bdirector(a)? general\b'
+      - '\bdirettore generale\b'
+  - name: Hotel Manager
+    include:
+      - '\bhotel manager\b'
+      - '\bresort manager\b'
+      - '\bdirecteur (trice )?d.h[ôo]tel\b'
+      - '\bdirector(a)? de hotel\b'
+  - name: Director of Sales & Marketing
+    include:
+      - '\bdirector,? (of )?sales (&|and) marketing\b'
+      - '\bdosm\b'
+      - '\b(director|head) of commercial\b'
+      - '\bcommercial director\b'
+      - '\bdirector,? (of )?sales\b'
+      - '\bdirecteur (trice )?commercial\b'
+      - '\bdirector(a)? comercial\b'
+
+exclude:
+  - '\bassistant\b'
+  - '\bdeputy\b'
+  - '\bassociate\b'
+  - '\bexecutive assistant\b'
+  - '\bpersonal assistant\b'
+  - '\bpa to\b'
+  - '\bto (the )?general manager\b'
+  - '\brestaurants?\b'
+  - '\boutlets?\b'
+  - '\bbars?\b'
+  - '\bspa\b'
+  - '\bclub\b'
+  - '\bgolf\b'
+  - '\bbeach\s?club\b'
+  - '\bf ?& ?b\b'
+  - '\bfood\b'
+  - '\bretail\b'
+  - '\bintern(ship)?\b'
+  - '\btrainee\b'
+  - '\bcatering\b'
+  - '\bevents?\b'
+  - '\bgroup sales\b'
+  - '\bleisure sales\b'
+  - '\btransient\b'
+  - '\bdiplomatic\b'
+  - '\bresidential\b'
+  - '\bregional director of sales\b'
+  - '\bsenior sales manager\b'
+  - '\bsales manager\b'
+  - '\bstagione\b'
+
+sources:
+  # ---------- Brands Eric asked for ----------
+  - name: Marriott (luxury brands)
+    type: marriott_paradox
+    base_url: https://careers.marriott.com
+    brands: [The Ritz-Carlton, St. Regis, JW Marriott, EDITION, Bulgari Hotels and Resorts, Luxury Collection, W Hotels]
+    categories: [Property Leadership, Sales & Marketing]
+
+  - name: Four Seasons
+    type: workday
+    host: fourseasons.wd3.myworkdayjobs.com
+    tenant: fourseasons
+    site: Search
+    public_site: https://fourseasons.wd3.myworkdayjobs.com/en-US/Search
+
+  - name: Rosewood
+    type: avature
+    base_url: https://careers.rosewoodhotelgroup.com/en_US/careers
+
+  - name: Accor (Sofitel, Raffles, Fairmont, Orient Express)
+    type: accor_sitemap
+    sitemap: https://careers.accor.com/vacanciessitemap.xml
+    brand_keywords: [sofitel, raffles, fairmont, orient express, emblems, faena, banyan tree]
+
+  - name: Relais & Chateaux
+    type: smartrecruiters
+    company: RelaisChateaux
+
+  # ---------- Added brands ----------
+  - name: Aman
+    type: workday
+    host: aman.wd103.myworkdayjobs.com
+    tenant: aman
+    site: AmanGroupExternal
+    public_site: https://aman.wd103.myworkdayjobs.com/AmanGroupExternal
+
+  - name: Six Senses (IHG)
+    type: ihg
+    brand_path: six-senses
+
+  - name: Regent (IHG)
+    type: ihg
+    brand_path: regent
+
+  - name: Mandarin Oriental
+    type: mandarin_sitemap
+    sitemap: https://careers.mandarinoriental.com/sitemap.xml
+
+  - name: The Peninsula
+    type: successfactors_rmk
+    base_url: https://careers.hshgroup.com/ThePeninsula
+
+  - name: Belmond
+    type: workable
+    account: belmond-uk-ltd
+
+  - name: Auberge Collection
+    type: smartrecruiters
+    company: AubergeCollection
+
+  - name: Dorchester Collection
+    type: talentsoft
+    base_url: https://dc-careers.talent-soft.com
+
+  - name: Oetker Collection
+    type: talentsoft
+    base_url: https://oetkercollection-career.talent-soft.com

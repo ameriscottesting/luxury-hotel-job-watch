@@ -1,0 +1,58 @@
+name: Daily luxury hotel job check
+
+on:
+  schedule:
+    # 10:50 UTC = 5:50 AM in Bogota (UTC-5, no daylight saving).
+    # GitHub often starts scheduled jobs a few minutes late, so this lands around 6:00.
+    - cron: "50 10 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (no email, no saved state)"
+        type: boolean
+        default: false
+      only:
+        description: "Only run sources whose name contains this text"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-jobs
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Scrape and report
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          set -- 
+          if [ "$DRY_RUN" = "true" ]; then set -- "$@" --dry-run; fi
+          if [ -n "$ONLY" ]; then set -- "$@" --only "$ONLY"; fi
+          python -m scraper.run "$@"
+      - name: Add report to the run summary
+        if: always()
+        run: test -f reports/latest.md && cat reports/latest.md >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Save state
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          git config user.name "job-watch-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state reports
+          git diff --cached --quiet || git commit -m "Daily job check $(date -u +%F)"
+          git push
