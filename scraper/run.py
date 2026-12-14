@@ -2,7 +2,7 @@
 
     python -m scraper.run                 # full run, sends email if SMTP is set
     python -m scraper.run --dry-run       # no email, no state written
-    python -m scraper.run --only Aman     # one source (substring match)
+    python -m scraper.run --only Aman     # sources by name substring, comma-separated
 """
 from __future__ import annotations
 
@@ -58,7 +58,8 @@ def main(argv=None) -> int:
     results = []  # per-source summary for the report
     for src in cfg["sources"]:
         name = src["name"]
-        if args.only and args.only.lower() not in name.lower():
+        wanted = [w.strip().lower() for w in args.only.split(",") if w.strip()]
+        if wanted and not any(w in name.lower() for w in wanted):
             continue
         adapter = ADAPTERS.get(src["type"])
         st = state["sources"].setdefault(name, {"jobs": {}, "cache": {}})
