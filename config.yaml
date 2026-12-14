@@ -149,3 +149,32 @@ sources:
   - name: Oetker Collection
     type: teamtailor
     base_url: https://careers.oetkerhotels.com
+
+  - name: Kempinski
+    type: pinpoint
+    base_url: https://kempinski.pinpointhq.com
+
+  # Hilton's luxury brands, via Hilton's Oracle Recruiting job search.
+  - name: Waldorf Astoria (Hilton)
+    type: oracle_orc
+    host: efet.fa.us2.oraclecloud.com
+    site: CX_1
+    keyword: waldorf astoria
+    must_contain: waldorf
+
+  - name: Conrad (Hilton)
+    type: oracle_orc
+    host: efet.fa.us2.oraclecloud.com
+    site: CX_1
+    keyword: conrad
+    must_contain: conrad
+
+  - name: LXR (Hilton)
+    type: oracle_orc
+    host: efet.fa.us2.oraclecloud.com
+    site: CX_1
+    keyword: lxr
+    must_contain: lxr
+
+  # Capella Hotel Group has no central careers site (each hotel posts its own
+  # jobs), so it is not covered.

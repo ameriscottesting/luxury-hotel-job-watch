@@ -19,6 +19,9 @@ Viviana. The email also lists every matching role still open.
 | The Peninsula | careers.hshgroup.com (SuccessFactors) search pages |
 | Dorchester Collection | Talentsoft job list |
 | Oetker Collection | Teamtailor jobs RSS feed |
+| Kempinski | Pinpoint postings JSON |
+| Waldorf Astoria, Conrad, LXR (Hilton) | Hilton's Oracle Recruiting job search JSON |
+| Capella | Not covered: no central careers site |
 
 ## Changing things
 
