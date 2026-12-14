@@ -20,6 +20,7 @@ Viviana. The email also lists every matching role still open.
 | Dorchester Collection | Talentsoft job list |
 | Oetker Collection | Teamtailor jobs RSS feed |
 | Kempinski | Pinpoint postings JSON |
+| Cheval Blanc (LVMH) | lvmh.com job offers search |
 | Waldorf Astoria, Conrad, LXR (Hilton) | Hilton's Oracle Recruiting job search JSON |
 | Capella | Not covered: no central careers site |
 

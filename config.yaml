@@ -150,6 +150,10 @@ sources:
     type: teamtailor
     base_url: https://careers.oetkerhotels.com
 
+  - name: Cheval Blanc (LVMH)
+    type: lvmh
+    maison: Cheval Blanc
+
   - name: Kempinski
     type: pinpoint
     base_url: https://kempinski.pinpointhq.com
