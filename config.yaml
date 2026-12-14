@@ -38,7 +38,7 @@ roles:
       - '\bdirector(a)? comercial\b'
 
 exclude:
-  - '\bassistant\b'
+  - '\bass+is?stant\b'
   - '\bdeputy\b'
   - '\bassociate\b'
   - '\bexecutive assistant\b'
