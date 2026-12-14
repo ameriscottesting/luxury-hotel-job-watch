@@ -1,1 +1,1698 @@
-{"sources": {}}
+{
+ "sources": {
+  "Accor (Sofitel, Raffles, Fairmont, Orient Express)": {
+   "cache": {
+    "details": {
+     "101980": {
+      "location": "Novotel Samator Surabaya Timur, Surabaya, Indonesia",
+      "posted": "2026-11-23",
+      "title": "Director of Sales"
+     },
+     "101981": {
+      "location": "Novotel Samator Surabaya Timur, Surabaya, Indonesia",
+      "posted": "2026-11-23",
+      "title": "assistant Director of Sales"
+     },
+     "102143": {
+      "location": "FAIRMONT AGRA, Agra, India",
+      "posted": "2026-10-18",
+      "title": "Director of Sales (Weddings & MICE) - Fairmont Agra"
+     },
+     "102535": {
+      "location": "FAIRMONT AGRA, Agra, India",
+      "posted": "2026-10-18",
+      "title": "Associate Director of Sales (Weddings & MICE) - Fairmont Agra"
+     },
+     "102671": {
+      "location": "Mövenpick Resort El Quseir, El Quseir, Egypt",
+      "posted": "2026-10-15",
+      "title": "General Manager - Movenpick Resort El Quseir"
+     },
+     "103612": {
+      "location": "Novotel Amsterdam Schiphol Airport, Hoofddorp, Netherlands",
+      "posted": "2026-10-02",
+      "title": "Director of Sales & Marketing"
+     },
+     "109171": {
+      "location": "THE HOXTON OSLO, Oslo",
+      "posted": "2026-12-09",
+      "title": "Director of Sales"
+     },
+     "109957": {
+      "location": "Novotel Strasbourg Centre Halles, Strasbourg, France",
+      "posted": "2026-10-28",
+      "title": "DIRECTEUR COMMERCIAL MULTI SITES (H/F/X) NOVOTEL / IBIS HALLES / IBIS CENTRE HISTORIQUE"
+     },
+     "109958": {
+      "location": "Novotel Strasbourg Centre Halles, Strasbourg, France",
+      "posted": "2026-10-27",
+      "title": "Directeur Général de transition (H/F/X) IBIS & NOVOTEL STRASBOURG CENTRE HALLES"
+     },
+     "111058": {
+      "location": "Fairmont Orchid - Hawaii, Kohala Coast, United States",
+      "posted": "2026-09-21",
+      "title": "Director of Sales & Marketing"
+     },
+     "111148": {
+      "location": "ibis Styles Johor Iskandar Puteri, Iskandar Puteri, Malaysia",
+      "posted": "2026-09-22",
+      "title": "Assistant Director of Sales"
+     },
+     "111161": {
+      "location": "ibis Styles Johor Iskandar Puteri, Iskandar Puteri, Malaysia",
+      "posted": "2026-09-22",
+      "title": "Director of Sales"
+     },
+     "111212": {
+      "location": "Mercure Saint-Omer Centre Gare, Saint-Omer, France",
+      "posted": "2026-09-22",
+      "title": "GENERAL MANAGER / DIRECTEUR(TRICE) D’HÔTEL H/F"
+     },
+     "111433": {
+      "location": "Novotel Melbourne on Collins, Melbourne, Australia",
+      "posted": "2026-11-29",
+      "title": "General Manager | Novotel Melbourne on Collins"
+     },
+     "111564": {
+      "location": "Fairmont Chateau Lake Louise, Lake Louise, Canada",
+      "posted": "2026-12-10",
+      "title": "Restaurant General Manager - Lakeview Lounge (Contract)"
+     },
+     "111913": {
+      "location": "Doha, Qatar",
+      "posted": "2026-09-28",
+      "title": "Cluster General Manager"
+     },
+     "112016": {
+      "location": "Movenpick Resort Al Marjan Island, Ras Al-Khaimah, United Arab Emirates",
+      "posted": "2026-09-29",
+      "title": "Restaurant General Manager - ULA Beach RAK"
+     },
+     "112063": {
+      "location": "NOVOTEL GALATI, Galați, Romania",
+      "posted": "2026-12-10",
+      "title": "General Manager Novotel Galati"
+     },
+     "112506": {
+      "location": "Pullman London St Pancras, London, United Kingdom",
+      "posted": "2026-10-02",
+      "title": "General Manager - Pullman London St Pancras"
+     },
+     "113158": {
+      "location": "EMBLEMS ELATOS RESORT & SPA, Parnassos, Greece",
+      "posted": "2026-10-08",
+      "title": "General Manager Elatos Mountain Resort, Emblems Collection | Parnassos, Greece"
+     },
+     "113526": {
+      "location": ", Gurugram, India",
+      "posted": "2026-10-10",
+      "title": "Director of Sales"
+     },
+     "113561": {
+      "location": "Movenpick Resort Al Marjan Island, Ras Al-Khaimah, United Arab Emirates",
+      "posted": "2026-11-19",
+      "title": "Cluster Commercial Director"
+     },
+     "114012": {
+      "location": ", Makkah, Saudi Arabia",
+      "posted": "2026-10-14",
+      "title": "Cluster Director of Sales – Swissôtel Makkah & Swissôtel Al Maqam (Saudi National)"
+     },
+     "114375": {
+      "location": "Mövenpick Hotel Waad Al Shamal, Turaif, Saudi Arabia",
+      "posted": "2026-11-02",
+      "title": "Director of Sales and Marketing (Prefer Arabic Speaker)"
+     },
+     "114774": {
+      "location": "ibis New Delhi Aerocity, New Delhi, India",
+      "posted": "2026-10-22",
+      "title": "Director of Sales, NSO, North"
+     },
+     "114830": {
+      "location": "Key Biscayne, United States",
+      "posted": "2026-12-07",
+      "title": "Managing Director (Members Club)"
+     },
+     "115149": {
+      "location": "Fairmont Dallas, Dallas, United States",
+      "posted": "2026-10-24",
+      "title": "Director of Sales"
+     },
+     "115218": {
+      "location": "ibis Oran les Falaises, Oran, Algeria",
+      "posted": "2026-10-26",
+      "title": "General Manager"
+     },
+     "115219": {
+      "location": "Hôtel Mercure Rif Nador, Nador, Morocco",
+      "posted": "2026-11-02",
+      "title": "General Manager Nador"
+     },
+     "115221": {
+      "location": "ibis Beauvais Aéroport, Beauvais, France",
+      "posted": "2026-10-22",
+      "title": "FR - Directeur général (H/F/X)"
+     },
+     "115228": {
+      "location": "Raffles Boston, Boston, United States",
+      "posted": "2026-10-21",
+      "title": "Raffles Boston - General Manager"
+     },
+     "115232": {
+      "location": "Fairmont Royal Palm Marrakech, Marrakesh, Morocco",
+      "posted": "2026-10-19",
+      "title": "Hotel Manager"
+     },
+     "115234": {
+      "location": "FAIRMONT RESIDENCES FAIRMONT CITYSTARS SHARM EL SHEIKH RESID, Sharm El-Sheikh, Egypt",
+      "posted": "2026-10-19",
+      "title": "General Manager - Fairmont Sharm El Sheikh (Pre-Opening)"
+     },
+     "115235": {
+      "location": "Fairmont Hotel Vancouver, Vancouver, Canada",
+      "posted": "2026-11-13",
+      "title": "Hotel Manager"
+     },
+     "115248": {
+      "location": "Fairmont Le Château Frontenac, Québec City, Canada",
+      "posted": "2026-10-26",
+      "title": "General Manager - Fairmont Le Chateau Frontenac"
+     },
+     "115319": {
+      "location": "ibis budget Enfield, Sydney, Australia",
+      "posted": "2026-10-27",
+      "title": "Hotel Manager"
+     },
+     "115339": {
+      "location": "GRAND MERCURE INDORE RESORT, Indore, India",
+      "posted": "2026-10-27",
+      "title": "General Manager, Grand Mercure Resort, Indore"
+     },
+     "115340": {
+      "location": "GRAND MERCURE AMRITSAR AIRPORT ROAD, Amritsar, India",
+      "posted": "2026-10-27",
+      "title": "General Manager, Grand Mercure Amritsar Airport Road"
+     },
+     "115344": {
+      "location": "Novotel Chennai Chamiers Road, Chennai, India",
+      "posted": "2026-10-27",
+      "title": "General Manager, Novotel Chennai Chamiers Road"
+     },
+     "115757": {
+      "location": "Rixos Al Mairid Ras Al Khaimah, Ras Al-Khaimah, United Arab Emirates",
+      "posted": "2026-12-09",
+      "title": "Assistant Director of Sales (Russian Speakers Only)"
+     },
+     "115878": {
+      "location": "Fairmont Le Château Frontenac, Québec City, Canada",
+      "posted": "2026-10-30",
+      "title": "Directeur(trice) général(e) - Fairmont Le Château Frontenac"
+     },
+     "116085": {
+      "location": "SWISSOTEL BUYUK EFES IZMIR, İzmir, Turkey",
+      "posted": "2026-11-02",
+      "title": "Director of Sales and Marketing"
+     },
+     "116102": {
+      "location": "House of Louise London, London, United Kingdom",
+      "posted": "2026-11-02",
+      "title": "General Manager"
+     },
+     "116133": {
+      "location": "Hôtel Mercure Quemado Resort, Al Hoceima, Morocco",
+      "posted": "2026-11-02",
+      "title": "General Manager - Al hoceima"
+     },
+     "116576": {
+      "location": "ibis Seef Manama, Manama, Bahrain",
+      "posted": "2026-11-05",
+      "title": "Cluster Director of Sales & Marketing"
+     },
+     "116584": {
+      "location": "Sofitel Agadir Thalassa sea & spa, Agadir, Morocco",
+      "posted": "2026-11-05",
+      "title": "Directeur Commercial (F/H)"
+     },
+     "116826": {
+      "location": "MONDRIAN DOHA, Doha, Qatar",
+      "posted": "2026-11-23",
+      "title": "Director of Sales & Marketing"
+     },
+     "116833": {
+      "location": "Pullman Auckland Airport, Auckland, New Zealand",
+      "posted": "2026-11-08",
+      "title": "Commercial Director"
+     },
+     "116922": {
+      "location": "HYDE MEXICO CITY REFORMA ANGEL, Mexico City, Mexico",
+      "posted": "2026-11-09",
+      "title": "General Manager"
+     },
+     "117192": {
+      "location": "ibis London Wembley, Wembley, United Kingdom",
+      "posted": "2026-11-11",
+      "title": "Assistant General Manager"
+     },
+     "117370": {
+      "location": "Rixos Marina Abu Dhabi, Abu Dhabi, United Arab Emirates",
+      "posted": "2026-11-12",
+      "title": "Assistant Director of Sales - Corporate"
+     },
+     "117374": {
+      "location": "ibis Styles Périgueux Trélissac, TRELISSAC, France",
+      "posted": "2026-11-23",
+      "title": "FR - Directeur d'hôtel (H/F/X)"
+     },
+     "117459": {
+      "location": "Fairmont Ambassador Seoul, Seoul, Korea, Republic of",
+      "posted": "2026-11-13",
+      "title": "PA (Personal Assistant  to General Manager)"
+     },
+     "117793": {
+      "location": "Novotel Devonport, Devonport, Australia",
+      "posted": "2026-11-17",
+      "title": "General Manager - Novotel Devonport"
+     },
+     "117829": {
+      "location": "",
+      "posted": "",
+      "title": ""
+     },
+     "117944": {
+      "location": "MGALLERY LE VENDOME BEIRUT, Beirut, Lebanon",
+      "posted": "2026-11-18",
+      "title": "Assistant Director of Sales"
+     },
+     "117957": {
+      "location": "Buccaneer Drive, 4655, Urangan, AUS",
+      "posted": "2026-11-18",
+      "title": "General Manager"
+     },
+     "118061": {
+      "location": "SLS Baha Mar, Nassau, Bahamas",
+      "posted": "2026-11-18",
+      "title": "Assistant Restaurant General Manager - Carna"
+     },
+     "118070": {
+      "location": ", Kuching, Malaysia",
+      "posted": "2026-11-19",
+      "title": "Hotel Manager"
+     },
+     "118174": {
+      "location": "Rimrock Banff, Emblems Collection, Banff, Canada",
+      "posted": "2026-11-20",
+      "title": "General Manager - Rimrock Banff, Emblems Collection"
+     },
+     "118263": {
+      "location": "53 - 54 The Esplanade, 2257, Ettalong, AUS",
+      "posted": "2026-11-20",
+      "title": "Hotel Manager"
+     },
+     "118278": {
+      "location": "THE HOXTON, LLOYD, Amsterdam, Netherlands",
+      "posted": "2026-11-30",
+      "title": "Director of Sales"
+     },
+     "118418": {
+      "location": "Fairmont Mount Kenya Safari Club, Nanyuki, Kenya",
+      "posted": "2026-12-01",
+      "title": "Hotel Manager"
+     },
+     "118449": {
+      "location": ", Colombo",
+      "posted": "2026-11-23",
+      "title": "General Manager - Pullman Colombo Downtown, Sri Lanka"
+     },
+     "118502": {
+      "location": ", Doha, Qatar",
+      "posted": "2026-11-29",
+      "title": "CLAW BBQ - Restaurant General Manager"
+     },
+     "118505": {
+      "location": "Fairmont Pittsburgh, Pittsburgh, United States",
+      "posted": "2026-11-22",
+      "title": "Assistant fl.2 General Manager"
+     },
+     "118573": {
+      "location": "Novotel Perth Langley, Perth, Australia",
+      "posted": "2026-11-24",
+      "title": "General Manager - Novotel Perth Langley"
+     },
+     "118700": {
+      "location": "Paris, France",
+      "posted": "2026-11-25",
+      "title": "Directeur d'hôtel / General Manager (F/H/X) - Paris Bastille"
+     },
+     "118729": {
+      "location": "ibis budget London Whitechapel - Brick Lane, London, United Kingdom",
+      "posted": "2026-11-25",
+      "title": "General Manager - ibis Budget London Whitechapel"
+     },
+     "118731": {
+      "location": "Mondrian Mexico City Condesa, Mexico City, Mexico",
+      "posted": "2026-11-25",
+      "title": "Executive Assistant for General Manager - Mondrian Mexico City"
+     },
+     "119098": {
+      "location": ", Kuta Selatan, Indonesia",
+      "posted": "2026-11-30",
+      "title": "Director of Sales & Marketing"
+     },
+     "119149": {
+      "location": "Rixos Premium Magawish Suites and Villas, Hurghada, Egypt",
+      "posted": "2026-11-30",
+      "title": "Executive Assistant for General Manager"
+     },
+     "119173": {
+      "location": "Mama Shelter Nice, Nice, France",
+      "posted": "2026-11-30",
+      "title": "General Manager (H/F/NB) | Mama Shelter Nice"
+     },
+     "119190": {
+      "location": "Fairmont Château Laurier, Ottawa, Canada",
+      "posted": "2026-12-03",
+      "title": "Hotel Manager (Full-Time)"
+     },
+     "119281": {
+      "location": ", Hyderabad, India",
+      "posted": "2026-12-04",
+      "title": "Executive Secretary to General Manager"
+     },
+     "119512": {
+      "location": "Novotel Bali Ubud Resort (Opening Mid-2025), Ubud, Indonesia",
+      "posted": "2026-12-03",
+      "title": "Director of Sales & Marketing"
+     },
+     "119513": {
+      "location": "Novotel Bali Ubud Resort (Opening Mid-2025), Ubud, Indonesia",
+      "posted": "2026-12-03",
+      "title": "Director of Sales"
+     },
+     "119522": {
+      "location": "49-63 Williams Esplanade, 4879, Palm Cove, AUS",
+      "posted": "2026-12-03",
+      "title": "Hotel Manager"
+     },
+     "119529": {
+      "location": "PULLMAN PULLMAN LIVING YEREVAN HC3W4, Yerevan",
+      "posted": "2026-12-04",
+      "title": "General Manager – Pullman Living & Residences Yerevan"
+     },
+     "119849": {
+      "location": "RAFFLES RANTHAMBORE, Ranthambore, India",
+      "posted": "2026-12-07",
+      "title": "General Manager - Raffles Ranthambore"
+     },
+     "119884": {
+      "location": "Taiping, Malaysia",
+      "posted": "2026-12-07",
+      "title": "GENERAL MANAGER - NOVOTEL TAIPING MALAYSIA"
+     },
+     "120090": {
+      "location": "Novotel London Tower Bridge, London, United Kingdom",
+      "posted": "2026-12-08",
+      "title": "Commercial Director"
+     },
+     "120164": {
+      "location": "Mövenpick Resort Waverly Phu Quoc, Ho Chi Minh City, Vietnam",
+      "posted": "2026-12-09",
+      "title": "Director of Sales & Marketing"
+     },
+     "120217": {
+      "location": "Delano Dubai, Dubai, United Arab Emirates",
+      "posted": "2026-12-09",
+      "title": "Director of Sales"
+     },
+     "120321": {
+      "location": "Novotel Bur Dubai, Dubai, United Arab Emirates",
+      "posted": "2026-12-10",
+      "title": "Cluster Director of Sales & Marketing"
+     },
+     "120325": {
+      "location": "Novotel Bur Dubai, Dubai, United Arab Emirates",
+      "posted": "2026-12-10",
+      "title": "Cluster Director of Sales"
+     },
+     "120334": {
+      "location": "Pullman Paris Tour Eiffel, Paris, France",
+      "posted": "2026-12-10",
+      "title": "Hotel Manager (H/F)"
+     },
+     "120364": {
+      "location": "MERCURE BHUBANESWAR, Bhubaneswar, India",
+      "posted": "2026-12-10",
+      "title": "Director of Sales - Mercure Bhubaneswar"
+     },
+     "120382": {
+      "location": "Mama Shelter Paris East, Paris, France",
+      "posted": "2026-12-10",
+      "title": "Hotel Manager (H/F/NB) | Mama Shelter Paris East 20e arr."
+     },
+     "120460": {
+      "location": "HYDE RESIDENCES DUBAI HILLS, Dubai, United Arab Emirates",
+      "posted": "2026-12-11",
+      "title": "General Manager - Residences"
+     },
+     "120470": {
+      "location": "Rixos Phu Quoc Vietnam - Ultra All Inclusive, Phu Quoc, Vietnam",
+      "posted": "2026-12-11",
+      "title": "Managing Director's Personal Chauffer (Personal Driver - Vietnamese Local Only)"
+     },
+     "120485": {
+      "location": "Novotel Jaipur Convention Centre, Jaipur, India",
+      "posted": "2026-12-11",
+      "title": "Director of Sales & Marketing"
+     },
+     "120526": {
+      "location": "Fairmont Pacific Rim, Vancouver, Canada",
+      "posted": "2026-12-11",
+      "title": "Hotel Manager"
+     },
+     "120646": {
+      "location": "Krabi, Thailand",
+      "posted": "2026-12-14",
+      "title": "General Manager - Grand Mercure Krabi Ao Nang"
+     },
+     "120655": {
+      "location": "Mövenpick Resort Waverly Phu Quoc, Phu Quoc, Vietnam",
+      "posted": "2026-12-14",
+      "title": "Director of Sales & Marketing"
+     },
+     "25638": {
+      "location": "Pullman Bandung Grand Central, Bandung, Indonesia",
+      "posted": "2026-10-01",
+      "title": "Personal Assistant to General Manager"
+     },
+     "73274": {
+      "location": "Swissôtel Tbilisi, Tbilisi, Georgia",
+      "posted": "2026-12-07",
+      "title": "Cluster General Manager - Swissotel Tbilisi & Mercure Tbilisi Old Town"
+     },
+     "83351": {
+      "location": "Fairmont Royal Palm Marrakech, Marrakesh, Morocco",
+      "posted": "2026-10-09",
+      "title": "Director of Sales - MICE"
+     },
+     "85533": {
+      "location": "SWISSOTEL BUYUK EFES IZMIR, İzmir, Turkey",
+      "posted": "2026-11-10",
+      "title": "Director of Sales"
+     },
+     "88204": {
+      "location": "",
+      "posted": "",
+      "title": ""
+     },
+     "94841": {
+      "location": "Makkah, Saudi Arabia",
+      "posted": "2026-10-23",
+      "title": "Managing Director - Fairmont, Raffles, Swissôtel & Swissôtel Al Maqam -  Makkah"
+     },
+     "99041": {
+      "location": "Singapore",
+      "posted": "2026-09-26",
+      "title": "Director of Sales & Marketing - Novotel Singapore Robertson Quay"
+     }
+    }
+   },
+   "jobs": {
+    "111058": {
+     "brand": "Fairmont",
+     "first_seen": "2026-12-14",
+     "id": "111058",
+     "last_seen": "2026-12-14",
+     "location": "Fairmont Orchid - Hawaii, Kohala Coast, United States",
+     "posted": "2026-09-21",
+     "role": "Director of Sales & Marketing",
+     "source": "Accor (Sofitel, Raffles, Fairmont, Orient Express)",
+     "title": "Director of Sales & Marketing",
+     "url": "https://careers.accor.com/global/en/job/director-of-sales-and-marketing-in-fairmont-orchid-hawaii-kohala-coast-united-states-jid-111058"
+    },
+    "113158": {
+     "brand": "Emblems",
+     "first_seen": "2026-12-14",
+     "id": "113158",
+     "last_seen": "2026-12-14",
+     "location": "EMBLEMS ELATOS RESORT & SPA, Parnassos, Greece",
+     "posted": "2026-10-08",
+     "role": "General Manager",
+     "source": "Accor (Sofitel, Raffles, Fairmont, Orient Express)",
+     "title": "General Manager Elatos Mountain Resort, Emblems Collection | Parnassos, Greece",
+     "url": "https://careers.accor.com/global/en/job/general-manager-elatos-mountain-resort-emblems-collection-parnassos-greece-in-emblems-elatos-resort-and-spa-parnassos-greece-jid-113158"
+    },
+    "115149": {
+     "brand": "Fairmont",
+     "first_seen": "2026-12-14",
+     "id": "115149",
+     "last_seen": "2026-12-14",
+     "location": "Fairmont Dallas, Dallas, United States",
+     "posted": "2026-10-24",
+     "role": "Director of Sales & Marketing",
+     "source": "Accor (Sofitel, Raffles, Fairmont, Orient Express)",
+     "title": "Director of Sales",
+     "url": "https://careers.accor.com/global/en/job/director-of-sales-in-fairmont-dallas-dallas-united-states-jid-115149"
+    },
+    "115228": {
+     "brand": "Raffles",
+     "first_seen": "2026-12-14",
+     "id": "115228",
+     "last_seen": "2026-12-14",
+     "location": "Raffles Boston, Boston, United States",
+     "posted": "2026-10-21",
+     "role": "General Manager",
+     "source": "Accor (Sofitel, Raffles, Fairmont, Orient Express)",
+     "title": "Raffles Boston - General Manager",
+     "url": "https://careers.accor.com/global/en/job/raffles-boston-general-manager-in-raffles-boston-boston-united-states-jid-115228"
+    },
+    "115232": {
+     "brand": "Fairmont",
+     "first_seen": "2026-12-14",
+     "id": "115232",
+     "last_seen": "2026-12-14",
+     "location": "Fairmont Royal Palm Marrakech, Marrakesh, Morocco",
+     "posted": "2026-10-19",
+     "role": "Hotel Manager",
+     "source": "Accor (Sofitel, Raffles, Fairmont, Orient Express)",
+     "title": "Hotel Manager",
+     "url": "https://careers.accor.com/global/en/job/hotel-manager-in-fairmont-royal-palm-marrakech-marrakesh-morocco-jid-115232"
+    },
+    "115234": {
+     "brand": "Fairmont",
+     "first_seen": "2026-12-14",
+     "id": "115234",
+     "last_seen": "2026-12-14",
+     "location": "FAIRMONT RESIDENCES FAIRMONT CITYSTARS SHARM EL SHEIKH RESID, Sharm El-Sheikh, Egypt",
+     "posted": "2026-10-19",
+     "role": "General Manager",
+     "source": "Accor (Sofitel, Raffles, Fairmont, Orient Express)",
+     "title": "General Manager - Fairmont Sharm El Sheikh (Pre-Opening)",
+     "url": "https://careers.accor.com/global/en/job/general-manager-fairmont-sharm-el-sheikh-pre-opening-in-fairmont-residences-fairmont-citystars-sharm-el-sh-jid-115234"
+    },
+    "115235": {
+     "brand": "Fairmont",
+     "first_seen": "2026-12-14",
+     "id": "115235",
+     "last_seen": "2026-12-14",
+     "location": "Fairmont Hotel Vancouver, Vancouver, Canada",
+     "posted": "2026-11-13",
+     "role": "Hotel Manager",
+     "source": "Accor (Sofitel, Raffles, Fairmont, Orient Express)",
+     "title": "Hotel Manager",
+     "url": "https://careers.accor.com/global/en/job/hotel-manager-in-fairmont-hotel-vancouver-vancouver-canada-jid-115235"
+    },
+    "115248": {
+     "brand": "Fairmont",
+     "first_seen": "2026-12-14",
+     "id": "115248",
+     "last_seen": "2026-12-14",
+     "location": "Fairmont Le Château Frontenac, Québec City, Canada",
+     "posted": "2026-10-26",
+     "role": "General Manager",
+     "source": "Accor (Sofitel, Raffles, Fairmont, Orient Express)",
+     "title": "General Manager - Fairmont Le Chateau Frontenac",
+     "url": "https://careers.accor.com/global/en/job/general-manager-fairmont-le-chateau-frontenac-in-fairmont-le-chateau-frontenac-quebec-city-canada-jid-115248"
+    },
+    "116584": {
+     "brand": "Sofitel",
+     "first_seen": "2026-12-14",
+     "id": "116584",
+     "last_seen": "2026-12-14",
+     "location": "Sofitel Agadir Thalassa sea & spa, Agadir, Morocco",
+     "posted": "2026-11-05",
+     "role": "Director of Sales & Marketing",
+     "source": "Accor (Sofitel, Raffles, Fairmont, Orient Express)",
+     "title": "Directeur Commercial (F/H)",
+     "url": "https://careers.accor.com/global/en/job/directeur-commercial-f-h-in-sofitel-agadir-thalassa-sea-and-spa-agadir-morocco-jid-116584"
+    },
+    "118174": {
+     "brand": "Emblems",
+     "first_seen": "2026-12-14",
+     "id": "118174",
+     "last_seen": "2026-12-14",
+     "location": "Rimrock Banff, Emblems Collection, Banff, Canada",
+     "posted": "2026-11-20",
+     "role": "General Manager",
+     "source": "Accor (Sofitel, Raffles, Fairmont, Orient Express)",
+     "title": "General Manager - Rimrock Banff, Emblems Collection",
+     "url": "https://careers.accor.com/global/en/job/general-manager-rimrock-banff-emblems-collection-in-rimrock-banff-emblems-collection-banff-canada-jid-118174"
+    },
+    "118418": {
+     "brand": "Fairmont",
+     "first_seen": "2026-12-14",
+     "id": "118418",
+     "last_seen": "2026-12-14",
+     "location": "Fairmont Mount Kenya Safari Club, Nanyuki, Kenya",
+     "posted": "2026-12-01",
+     "role": "Hotel Manager",
+     "source": "Accor (Sofitel, Raffles, Fairmont, Orient Express)",
+     "title": "Hotel Manager",
+     "url": "https://careers.accor.com/global/en/job/hotel-manager-in-fairmont-mount-kenya-safari-club-nanyuki-kenya-jid-118418"
+    },
+    "119190": {
+     "brand": "Fairmont",
+     "first_seen": "2026-12-14",
+     "id": "119190",
+     "last_seen": "2026-12-14",
+     "location": "Fairmont Château Laurier, Ottawa, Canada",
+     "posted": "2026-12-03",
+     "role": "Hotel Manager",
+     "source": "Accor (Sofitel, Raffles, Fairmont, Orient Express)",
+     "title": "Hotel Manager (Full-Time)",
+     "url": "https://careers.accor.com/global/en/job/hotel-manager-full-time-in-fairmont-chateau-laurier-ottawa-canada-jid-119190"
+    },
+    "119849": {
+     "brand": "Raffles",
+     "first_seen": "2026-12-14",
+     "id": "119849",
+     "last_seen": "2026-12-14",
+     "location": "RAFFLES RANTHAMBORE, Ranthambore, India",
+     "posted": "2026-12-07",
+     "role": "General Manager",
+     "source": "Accor (Sofitel, Raffles, Fairmont, Orient Express)",
+     "title": "General Manager - Raffles Ranthambore",
+     "url": "https://careers.accor.com/global/en/job/general-manager-raffles-ranthambore-in-raffles-ranthambore-ranthambore-india-jid-119849"
+    },
+    "120526": {
+     "brand": "Fairmont",
+     "first_seen": "2026-12-14",
+     "id": "120526",
+     "last_seen": "2026-12-14",
+     "location": "Fairmont Pacific Rim, Vancouver, Canada",
+     "posted": "2026-12-11",
+     "role": "Hotel Manager",
+     "source": "Accor (Sofitel, Raffles, Fairmont, Orient Express)",
+     "title": "Hotel Manager",
+     "url": "https://careers.accor.com/global/en/job/hotel-manager-in-fairmont-pacific-rim-vancouver-canada-jid-120526"
+    },
+    "94841": {
+     "brand": "Raffles",
+     "first_seen": "2026-12-14",
+     "id": "94841",
+     "last_seen": "2026-12-14",
+     "location": "Makkah, Saudi Arabia",
+     "posted": "2026-10-23",
+     "role": "General Manager",
+     "source": "Accor (Sofitel, Raffles, Fairmont, Orient Express)",
+     "title": "Managing Director - Fairmont, Raffles, Swissôtel & Swissôtel Al Maqam -  Makkah",
+     "url": "https://careers.accor.com/global/en/job/managing-director-fairmont-raffles-swissotel-and-swissotel-al-maqam-makkah-in-makkah-saudi-arabia-jid-94841"
+    }
+   },
+   "last_ok": "2026-12-14"
+  },
+  "Auberge Collection": {
+   "cache": {},
+   "jobs": {
+    "744000162155259": {
+     "brand": "Shell Bay Club & Resort",
+     "first_seen": "2026-12-14",
+     "id": "744000162155259",
+     "last_seen": "2026-12-14",
+     "location": "Shell Bay Club & Resort · Hallandale Beach, FL, United States",
+     "posted": "2026-11-17",
+     "role": "Director of Sales & Marketing",
+     "source": "Auberge Collection",
+     "title": "Director of Sales",
+     "url": "https://jobs.smartrecruiters.com/AubergeCollection/744000162155259"
+    },
+    "744000166027862": {
+     "brand": "Bishop's Lodge",
+     "first_seen": "2026-12-14",
+     "id": "744000166027862",
+     "last_seen": "2026-12-14",
+     "location": "Bishop's Lodge · Santa Fe, NM, United States",
+     "posted": "2026-12-08",
+     "role": "Hotel Manager",
+     "source": "Auberge Collection",
+     "title": "Resort Manager",
+     "url": "https://jobs.smartrecruiters.com/AubergeCollection/744000166027862"
+    },
+    "744000166547469": {
+     "brand": "Mauna Lani",
+     "first_seen": "2026-12-14",
+     "id": "744000166547469",
+     "last_seen": "2026-12-14",
+     "location": "Mauna Lani · Waimea, HI, United States",
+     "posted": "2026-12-10",
+     "role": "Hotel Manager",
+     "source": "Auberge Collection",
+     "title": "Resort Manager",
+     "url": "https://jobs.smartrecruiters.com/AubergeCollection/744000166547469"
+    }
+   },
+   "last_ok": "2026-12-14"
+  },
+  "Belmond": {
+   "cache": {},
+   "jobs": {
+    "2606A811D9": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "2606A811D9",
+     "last_seen": "2026-12-14",
+     "location": "Portofino, Italy",
+     "posted": "2026-11-11",
+     "role": "Hotel Manager",
+     "source": "Belmond",
+     "title": "Hotel Manager - Hotel Splendido, a Belmond Hotel Portofino",
+     "url": "https://apply.workable.com/belmond-uk-ltd/j/2606A811D9/"
+    },
+    "B5ADF1AA41": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "B5ADF1AA41",
+     "last_seen": "2026-12-14",
+     "location": "The Valley, Anguilla",
+     "posted": "2026-11-30",
+     "role": "Hotel Manager",
+     "source": "Belmond",
+     "title": "Resort Manager",
+     "url": "https://apply.workable.com/belmond-uk-ltd/j/B5ADF1AA41/"
+    }
+   },
+   "last_ok": "2026-12-14"
+  },
+  "Dorchester Collection": {
+   "cache": {},
+   "jobs": {},
+   "last_ok": "2026-12-14"
+  },
+  "Mandarin Oriental": {
+   "cache": {
+    "details": {
+     "assistant-director-of-sales-costa-d-en-blanes-illes-balears-spain": {},
+     "assistant-director-of-sales-rome-lazio-italy": {},
+     "assistant-director-of-sales-santiago-region-metropolitana-de-santiago-chile": {
+      "location": "Santiago, CL",
+      "posted": "2026-02-23",
+      "title": "Assistant Director of Sales"
+     },
+     "assistant-director-of-sales-shanghai-china": {
+      "location": "Shanghai, CN",
+      "posted": "2026-07-24",
+      "title": "Assistant Director of Sales"
+     },
+     "director-of-commercial-strategy-cortina-d-ampezzo-italy": {
+      "location": "Cortina d'Ampezzo, IT",
+      "posted": "2025-12-19",
+      "title": "Director of Commercial Strategy"
+     },
+     "director-of-commercial-strategy-jakarta-daerah-khusus-ibukota-jakarta-indonesia-8e9dacbe-78f0-43fc-b3cb-cc267ed59191": {},
+     "director-of-commercial-strategy-maldives": {
+      "location": "Maldives, MV",
+      "posted": "2026-04-16",
+      "title": "Director of Commercial Strategy"
+     },
+     "director-of-commercial-strategy-milano-italy": {},
+     "director-of-commercial-strategy-sanya-hainan-china": {},
+     "director-of-sales-bodrum-mugla-turkiye": {},
+     "director-of-sales-kuala-lumpur-selangor-malaysia-e854d38e-aa24-4ed8-8fc5-79d57ba66f94": {},
+     "director-of-sales-rome-lazio-italy": {
+      "location": "Rome, IT",
+      "posted": "2026-06-30",
+      "title": "Director of Sales"
+     },
+     "general-manager-iloy-and-iloy-grab-go-manilla-metro-manila-philippines": {},
+     "hotel-manager-abu-dhabi-united-arab-emirates": {},
+     "hotel-manager-istanbul-turkiye": {
+      "location": "Istanbul, TR",
+      "posted": "2024-09-02",
+      "title": "Hotel Manager"
+     },
+     "hotel-manager-london-england-united-kingdom-dccc410a-4eaf-4f71-a662-dfa13c5a6694": {},
+     "hotel-manager-shanghai-china": {}
+    }
+   },
+   "jobs": {
+    "director-of-commercial-strategy-cortina-d-ampezzo-italy": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "director-of-commercial-strategy-cortina-d-ampezzo-italy",
+     "last_seen": "2026-12-14",
+     "location": "Cortina d'Ampezzo, IT",
+     "posted": "2025-12-19",
+     "role": "Director of Sales & Marketing",
+     "source": "Mandarin Oriental",
+     "title": "Director of Commercial Strategy",
+     "url": "https://careers.mandarinoriental.com/jobs/director-of-commercial-strategy-cortina-d-ampezzo-italy"
+    },
+    "director-of-commercial-strategy-maldives": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "director-of-commercial-strategy-maldives",
+     "last_seen": "2026-12-14",
+     "location": "Maldives, MV",
+     "posted": "2026-04-16",
+     "role": "Director of Sales & Marketing",
+     "source": "Mandarin Oriental",
+     "title": "Director of Commercial Strategy",
+     "url": "https://careers.mandarinoriental.com/jobs/director-of-commercial-strategy-maldives"
+    },
+    "director-of-sales-rome-lazio-italy": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "director-of-sales-rome-lazio-italy",
+     "last_seen": "2026-12-14",
+     "location": "Rome, IT",
+     "posted": "2026-06-30",
+     "role": "Director of Sales & Marketing",
+     "source": "Mandarin Oriental",
+     "title": "Director of Sales",
+     "url": "https://careers.mandarinoriental.com/jobs/director-of-sales-rome-lazio-italy"
+    },
+    "hotel-manager-istanbul-turkiye": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "hotel-manager-istanbul-turkiye",
+     "last_seen": "2026-12-14",
+     "location": "Istanbul, TR",
+     "posted": "2024-09-02",
+     "role": "Hotel Manager",
+     "source": "Mandarin Oriental",
+     "title": "Hotel Manager",
+     "url": "https://careers.mandarinoriental.com/jobs/hotel-manager-istanbul-turkiye"
+    }
+   },
+   "last_ok": "2026-12-14"
+  },
+  "Marriott (luxury brands)": {
+   "cache": {},
+   "jobs": {
+    "P1-6196373-0": {
+     "brand": "Bulgari Hotels and Resorts",
+     "first_seen": "2026-12-14",
+     "id": "P1-6196373-0",
+     "last_seen": "2026-12-14",
+     "location": "Bulgari Resort Ranfushi, Maldives, Maldives",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Director of Sales & Marketing - Bvlgari Resort Ranfushi",
+     "url": "https://careers.marriott.com/director-of-sales-marketing-bvlgari-resort-ranfushi/job/P1-6196373-0"
+    },
+    "P1-6226797-0": {
+     "brand": "Bulgari Hotels and Resorts",
+     "first_seen": "2026-12-14",
+     "id": "P1-6226797-0",
+     "last_seen": "2026-12-14",
+     "location": "Bulgari Resort Ranfushi, Maldives, Maldives",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Director of Sales - Bvlgari Resort Ranfushi",
+     "url": "https://careers.marriott.com/director-of-sales-bvlgari-resort-ranfushi/job/P1-6226797-0"
+    },
+    "P1-6249213-0": {
+     "brand": "Luxury Collection",
+     "first_seen": "2026-12-14",
+     "id": "P1-6249213-0",
+     "last_seen": "2026-12-14",
+     "location": "SLS Hotel a Luxury Collection Hotel Beverly Hills, LOS ANGELES, California, United States",
+     "posted": "",
+     "role": "General Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "General Manager, SLS Hotel, a Luxury Collection Hotel, Beverly Hills",
+     "url": "https://careers.marriott.com/general-manager-sls-hotel-a-luxury-collection-hotel-beverly-hills/job/P1-6249213-0"
+    },
+    "P1-6324678-0": {
+     "brand": "W Hotels",
+     "first_seen": "2026-12-14",
+     "id": "P1-6324678-0",
+     "last_seen": "2026-12-14",
+     "location": "W Sardinia - Poltu Quatu, Arzachena, Sassari, Italy",
+     "posted": "",
+     "role": "Hotel Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "Hotel Manager, W Sardinia",
+     "url": "https://careers.marriott.com/hotel-manager-w-sardinia/job/P1-6324678-0"
+    },
+    "P1-6875633-0": {
+     "brand": "W Hotels",
+     "first_seen": "2026-12-14",
+     "id": "P1-6875633-0",
+     "last_seen": "2026-12-14",
+     "location": "W Toronto, Toronto, Ontario, Canada",
+     "posted": "",
+     "role": "General Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "General Manager, W Toronto",
+     "url": "https://careers.marriott.com/general-manager-w-toronto/job/P1-6875633-0"
+    },
+    "P1-6938590-0": {
+     "brand": "Luxury Collection",
+     "first_seen": "2026-12-14",
+     "id": "P1-6938590-0",
+     "last_seen": "2026-12-14",
+     "location": "Lajuli A Luxury Collection Hotel Kathmandu, Kathmandu, Nepal",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Director of Sales & Marketing",
+     "url": "https://careers.marriott.com/director-of-sales-marketing/job/P1-6938590-0"
+    },
+    "P1-7075871-0": {
+     "brand": "W Hotels",
+     "first_seen": "2026-12-14",
+     "id": "P1-7075871-0",
+     "last_seen": "2026-12-14",
+     "location": "W Sardinia - Poltu Quatu, Arzachena, Sassari, Italy",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Director of Sales, W Sardinia",
+     "url": "https://careers.marriott.com/director-of-sales-w-sardinia/job/P1-7075871-0"
+    },
+    "P1-7090835-0": {
+     "brand": "Luxury Collection",
+     "first_seen": "2026-12-14",
+     "id": "P1-7090835-0",
+     "last_seen": "2026-12-14",
+     "location": "Lajuli A Luxury Collection Hotel Kathmandu, Kathmandu, Nepal",
+     "posted": "",
+     "role": "General Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "General Manager-Lajuli, A Luxury Collection Hotel, Kathmandu",
+     "url": "https://careers.marriott.com/general-manager-lajuli-a-luxury-collection-hotel-kathmandu/job/P1-7090835-0"
+    },
+    "P1-7370231-0": {
+     "brand": "The Ritz-Carlton",
+     "first_seen": "2026-12-14",
+     "id": "P1-7370231-0",
+     "last_seen": "2026-12-14",
+     "location": "The Ritz-Carlton Marina del Rey, Marina Del Rey, California, United States",
+     "posted": "",
+     "role": "General Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "General Manager, The Ritz-Carlton, Marina del Rey",
+     "url": "https://careers.marriott.com/general-manager-the-ritz-carlton-marina-del-rey/job/P1-7370231-0"
+    },
+    "P1-7441751-0": {
+     "brand": "Luxury Collection",
+     "first_seen": "2026-12-14",
+     "id": "P1-7441751-0",
+     "last_seen": "2026-12-14",
+     "location": "Excelsior Hotel Gallia a Luxury Collection Hotel Milan, Milan, Milano, Italy",
+     "posted": "",
+     "role": "General Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "General Manager -  Excelsior Hotel Gallia a Luxury Collection Hotel Milan",
+     "url": "https://careers.marriott.com/general-manager-excelsior-hotel-gallia-a-luxury-collection-hotel-milan/job/P1-7441751-0"
+    },
+    "P1-7474381-0": {
+     "brand": "W Hotels",
+     "first_seen": "2026-12-14",
+     "id": "P1-7474381-0",
+     "last_seen": "2026-12-14",
+     "location": "W Hyderabad Hitec City, Hyderabad, Telangana, India",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Director of Sales and Marketing",
+     "url": "https://careers.marriott.com/director-of-sales-and-marketing/job/P1-7474381-0"
+    },
+    "P1-7563054-0": {
+     "brand": "St. Regis",
+     "first_seen": "2026-12-14",
+     "id": "P1-7563054-0",
+     "last_seen": "2026-12-14",
+     "location": "The St. Regis Xiamen, Xiamen, Fujian, China",
+     "posted": "",
+     "role": "General Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "General Manager-The St. Regis Xiamen",
+     "url": "https://careers.marriott.com/general-manager-the-st-regis-xiamen/job/P1-7563054-0"
+    },
+    "P1-7602759-0": {
+     "brand": "JW Marriott",
+     "first_seen": "2026-12-14",
+     "id": "P1-7602759-0",
+     "last_seen": "2026-12-14",
+     "location": "JW Marriott Marquis Hotel Dubai, Dubai, United Arab Emirates",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Multi-Property Director of Sales – Leisure",
+     "url": "https://careers.marriott.com/multi-property-director-of-sales-leisure/job/P1-7602759-0"
+    },
+    "P1-7609438-0": {
+     "brand": "The Ritz-Carlton",
+     "first_seen": "2026-12-14",
+     "id": "P1-7609438-0",
+     "last_seen": "2026-12-14",
+     "location": "The Ritz-Carlton St. Thomas, Saint Thomas, US Virgin Islands, United States",
+     "posted": "",
+     "role": "General Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "General Manager, The Ritz-Carlton St. Thomas",
+     "url": "https://careers.marriott.com/general-manager-the-ritz-carlton-st-thomas/job/P1-7609438-0"
+    },
+    "P1-7619097-0": {
+     "brand": "The Ritz-Carlton",
+     "first_seen": "2026-12-14",
+     "id": "P1-7619097-0",
+     "last_seen": "2026-12-14",
+     "location": "The Ritz-Carlton Residences Inner Harbor Baltimore, BALTIMORE, Maryland, United States",
+     "posted": "",
+     "role": "General Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "Residences General Manager, The Ritz-Carlton Residences Inner Harbor Baltimore",
+     "url": "https://careers.marriott.com/residences-general-manager-the-ritz-carlton-residences-inner-harbor-baltimore/job/P1-7619097-0"
+    },
+    "P1-7623861-0": {
+     "brand": "The Ritz-Carlton",
+     "first_seen": "2026-12-14",
+     "id": "P1-7623861-0",
+     "last_seen": "2026-12-14",
+     "location": "The Ritz-Carlton Fukuoka, Fukuoka, Fukuoka, Japan",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Director of Sales （営業部長）",
+     "url": "https://careers.marriott.com/director-of-sales-営業部長/job/P1-7623861-0"
+    },
+    "P1-7633561-0": {
+     "brand": "St. Regis",
+     "first_seen": "2026-12-14",
+     "id": "P1-7633561-0",
+     "last_seen": "2026-12-14",
+     "location": "The St. Regis Goa Resort, Goa, India",
+     "posted": "",
+     "role": "Hotel Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "Hotel Manager",
+     "url": "https://careers.marriott.com/hotel-manager/job/P1-7633561-0"
+    },
+    "P1-7636251-0": {
+     "brand": "The Ritz-Carlton",
+     "first_seen": "2026-12-14",
+     "id": "P1-7636251-0",
+     "last_seen": "2026-12-14",
+     "location": "The Ritz-Carlton Pune, Pune, Maharashtra, India",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Cluster Director of Sales & Marketing - Ventive Hotels, Pune",
+     "url": "https://careers.marriott.com/cluster-director-of-sales-marketing-ventive-hotels-pune/job/P1-7636251-0"
+    },
+    "P1-7638808-0": {
+     "brand": "Luxury Collection",
+     "first_seen": "2026-12-14",
+     "id": "P1-7638808-0",
+     "last_seen": "2026-12-14",
+     "location": "The Palace a Luxury Collection Hotel Madrid, Madrid, Spain",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Director Sales & Marketing",
+     "url": "https://careers.marriott.com/director-sales-marketing/job/P1-7638808-0"
+    },
+    "P1-7649511-0": {
+     "brand": "The Ritz-Carlton",
+     "first_seen": "2026-12-14",
+     "id": "P1-7649511-0",
+     "last_seen": "2026-12-14",
+     "location": "The Ritz-Carlton San Francisco, SAN FRANCISCO, California, United States",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Director of Sales and Marketing",
+     "url": "https://careers.marriott.com/director-of-sales-and-marketing/job/P1-7649511-0"
+    },
+    "P1-7651754-0": {
+     "brand": "W Hotels",
+     "first_seen": "2026-12-14",
+     "id": "P1-7651754-0",
+     "last_seen": "2026-12-14",
+     "location": "W Austin, AUSTIN, Texas, United States",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Director of Sales and Marketing",
+     "url": "https://careers.marriott.com/director-of-sales-and-marketing/job/P1-7651754-0"
+    },
+    "P1-7653019-0": {
+     "brand": "Luxury Collection",
+     "first_seen": "2026-12-14",
+     "id": "P1-7653019-0",
+     "last_seen": "2026-12-14",
+     "location": "TA AKTANA a Luxury Collection Resort & Spa Labuan Bajo, Labuan Bajo, East Nusa Tenggara, Indonesia",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Director of Sales & Marketing",
+     "url": "https://careers.marriott.com/director-of-sales-marketing/job/P1-7653019-0"
+    },
+    "P1-7686840-0": {
+     "brand": "The Ritz-Carlton",
+     "first_seen": "2026-12-14",
+     "id": "P1-7686840-0",
+     "last_seen": "2026-12-14",
+     "location": "The Ritz-Carlton Almaty, Almaty, Kazakhstan",
+     "posted": "",
+     "role": "General Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "General Manager -The Ritz-Carlton Almaty & The Ritz-Carlton Residences Almaty",
+     "url": "https://careers.marriott.com/general-manager-the-ritz-carlton-almaty-the-ritz-carlton-residences-almaty/job/P1-7686840-0"
+    },
+    "P1-7698004-0": {
+     "brand": "St. Regis",
+     "first_seen": "2026-12-14",
+     "id": "P1-7698004-0",
+     "last_seen": "2026-12-14",
+     "location": "The St. Regis Baku, Baku, Azerbaijan",
+     "posted": "",
+     "role": "Hotel Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "Hotel Manager",
+     "url": "https://careers.marriott.com/hotel-manager/job/P1-7698004-0"
+    },
+    "P1-7702256-0": {
+     "brand": "The Ritz-Carlton",
+     "first_seen": "2026-12-14",
+     "id": "P1-7702256-0",
+     "last_seen": "2026-12-14",
+     "location": "The Ritz-Carlton Dallas Las Colinas, IRVING, Texas, United States",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Director of Sales",
+     "url": "https://careers.marriott.com/director-of-sales/job/P1-7702256-0"
+    },
+    "P1-7703195-0": {
+     "brand": "EDITION",
+     "first_seen": "2026-12-14",
+     "id": "P1-7703195-0",
+     "last_seen": "2026-12-14",
+     "location": "The Reykjavik EDITION, Reykjavik, Iceland",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Director of Sales and Marketing - The Reykjavik EDITION",
+     "url": "https://careers.marriott.com/director-of-sales-and-marketing-the-reykjavik-edition/job/P1-7703195-0"
+    },
+    "P1-7705888-0": {
+     "brand": "St. Regis",
+     "first_seen": "2026-12-14",
+     "id": "P1-7705888-0",
+     "last_seen": "2026-12-14",
+     "location": "The St. Regis Langkawi, Langkawi, Kedah, Malaysia",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Director of Sales (KL Based)",
+     "url": "https://careers.marriott.com/director-of-sales-kl-based/job/P1-7705888-0"
+    },
+    "P1-7707209-0": {
+     "brand": "St. Regis",
+     "first_seen": "2026-12-14",
+     "id": "P1-7707209-0",
+     "last_seen": "2026-12-14",
+     "location": "The St. Regis Macao, Macau, China",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Director, Sales & Marketing",
+     "url": "https://careers.marriott.com/director-sales-marketing/job/P1-7707209-0"
+    },
+    "P1-7733364-0": {
+     "brand": "The Ritz-Carlton",
+     "first_seen": "2026-12-14",
+     "id": "P1-7733364-0",
+     "last_seen": "2026-12-14",
+     "location": "Dorado Beach a Ritz-Carlton Reserve, Dorado, Puerto Rico, United States",
+     "posted": "",
+     "role": "Hotel Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "Hotel Manager, Dorado Beach a Ritz-Carlton Reserve",
+     "url": "https://careers.marriott.com/hotel-manager-dorado-beach-a-ritz-carlton-reserve/job/P1-7733364-0"
+    },
+    "P1-7737678-0": {
+     "brand": "Luxury Collection",
+     "first_seen": "2026-12-14",
+     "id": "P1-7737678-0",
+     "last_seen": "2026-12-14",
+     "location": "Almare Luxury Collection Isla Mujeres Adult All-Inclusive, Isla Mujeres, Quintana Roo, Mexico",
+     "posted": "",
+     "role": "General Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "General Manager, Almare, a Luxury Collection Resort Isla Mujeres Cancun",
+     "url": "https://careers.marriott.com/general-manager-almare-a-luxury-collection-resort-isla-mujeres-cancun/job/P1-7737678-0"
+    },
+    "P1-7745561-0": {
+     "brand": "The Ritz-Carlton",
+     "first_seen": "2026-12-14",
+     "id": "P1-7745561-0",
+     "last_seen": "2026-12-14",
+     "location": "The Ritz-Carlton Bangkok, Bangkok, Bangkok, Thailand",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Multi Property Director of Sales - The Ritz-Carlton, Bangkok",
+     "url": "https://careers.marriott.com/multi-property-director-of-sales-the-ritz-carlton-bangkok/job/P1-7745561-0"
+    },
+    "P1-7752000-0": {
+     "brand": "The Ritz-Carlton",
+     "first_seen": "2026-12-14",
+     "id": "P1-7752000-0",
+     "last_seen": "2026-12-14",
+     "location": "The Ritz-Carlton Key Biscayne Miami, MIAMI, Florida, United States",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Market Director of Sales and Marketing",
+     "url": "https://careers.marriott.com/market-director-of-sales-and-marketing/job/P1-7752000-0"
+    },
+    "P1-7763438-0": {
+     "brand": "W Hotels",
+     "first_seen": "2026-12-14",
+     "id": "P1-7763438-0",
+     "last_seen": "2026-12-14",
+     "location": "W Goa, Goa, Goa, India",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Director of Sales & Marketing",
+     "url": "https://careers.marriott.com/director-of-sales-marketing/job/P1-7763438-0"
+    },
+    "P1-7790800-0": {
+     "brand": "The Ritz-Carlton",
+     "first_seen": "2026-12-14",
+     "id": "P1-7790800-0",
+     "last_seen": "2026-12-14",
+     "location": "The Ritz-Carlton Maldives Fari Islands, Male, Maldives",
+     "posted": "",
+     "role": "Hotel Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "Resort Manager",
+     "url": "https://careers.marriott.com/resort-manager/job/P1-7790800-0"
+    },
+    "P1-7801744-0": {
+     "brand": "The Ritz-Carlton",
+     "first_seen": "2026-12-14",
+     "id": "P1-7801744-0",
+     "last_seen": "2026-12-14",
+     "location": "The Ritz-Carlton Udaipur, Udaipur, India",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Director of Sales & Marketing - The Ritz-Carlton Udaipur",
+     "url": "https://careers.marriott.com/director-of-sales-marketing-the-ritz-carlton-udaipur/job/P1-7801744-0"
+    },
+    "P1-7807392-0": {
+     "brand": "W Hotels",
+     "first_seen": "2026-12-14",
+     "id": "P1-7807392-0",
+     "last_seen": "2026-12-14",
+     "location": "W Osaka, Osaka, Osaka-Fu, Japan",
+     "posted": "",
+     "role": "General Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "General Manager - W Osaka",
+     "url": "https://careers.marriott.com/general-manager-w-osaka/job/P1-7807392-0"
+    },
+    "P1-7827197-0": {
+     "brand": "W Hotels",
+     "first_seen": "2026-12-14",
+     "id": "P1-7827197-0",
+     "last_seen": "2026-12-14",
+     "location": "W Taipei, Taipei, Taipei, Taiwan, Province of China",
+     "posted": "",
+     "role": "Hotel Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "Hotel Manager 副總經理",
+     "url": "https://careers.marriott.com/hotel-manager-副總經理/job/P1-7827197-0"
+    },
+    "P1-7837488-0": {
+     "brand": "St. Regis",
+     "first_seen": "2026-12-14",
+     "id": "P1-7837488-0",
+     "last_seen": "2026-12-14",
+     "location": "ARTEZIA, Bengaluru, India",
+     "posted": "",
+     "role": "General Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "General Manager-ARTEZIA",
+     "url": "https://careers.marriott.com/general-manager-artezia/job/P1-7837488-0"
+    },
+    "P1-7884900-0": {
+     "brand": "The Ritz-Carlton",
+     "first_seen": "2026-12-14",
+     "id": "P1-7884900-0",
+     "last_seen": "2026-12-14",
+     "location": "The Ritz-Carlton San Francisco, SAN FRANCISCO, California, United States",
+     "posted": "",
+     "role": "General Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "General Manager, The Ritz-Carlton, San Francisco",
+     "url": "https://careers.marriott.com/general-manager-the-ritz-carlton-san-francisco/job/P1-7884900-0"
+    },
+    "P1-7892716-0": {
+     "brand": "W Hotels",
+     "first_seen": "2026-12-14",
+     "id": "P1-7892716-0",
+     "last_seen": "2026-12-14",
+     "location": "W Budapest, Budapest, Hungary",
+     "posted": "",
+     "role": "General Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "General Manager - W Budapest",
+     "url": "https://careers.marriott.com/general-manager-w-budapest/job/P1-7892716-0"
+    },
+    "P1-7892785-0": {
+     "brand": "St. Regis",
+     "first_seen": "2026-12-14",
+     "id": "P1-7892785-0",
+     "last_seen": "2026-12-14",
+     "location": "St. Regis Hotels Delhi NCR India, New Delhi, India",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Director Of Sales",
+     "url": "https://careers.marriott.com/director-of-sales/job/P1-7892785-0"
+    },
+    "P1-7895412-0": {
+     "brand": "W Hotels",
+     "first_seen": "2026-12-14",
+     "id": "P1-7895412-0",
+     "last_seen": "2026-12-14",
+     "location": "W San Francisco, SAN FRANCISCO, California, United States",
+     "posted": "",
+     "role": "General Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "General Manager, W San Francisco",
+     "url": "https://careers.marriott.com/general-manager-w-san-francisco/job/P1-7895412-0"
+    },
+    "P1-7895442-0": {
+     "brand": "The Ritz-Carlton",
+     "first_seen": "2026-12-14",
+     "id": "P1-7895442-0",
+     "last_seen": "2026-12-14",
+     "location": "The Ritz-Carlton Oahu Turtle Bay, Kahuku, Hawaii, United States",
+     "posted": "",
+     "role": "General Manager",
+     "source": "Marriott (luxury brands)",
+     "title": "General Manager, The Ritz-Carlton O'ahu, Turtle Bay",
+     "url": "https://careers.marriott.com/general-manager-the-ritz-carlton-o-ahu-turtle-bay/job/P1-7895442-0"
+    },
+    "P1-7915948-0": {
+     "brand": "The Ritz-Carlton",
+     "first_seen": "2026-12-14",
+     "id": "P1-7915948-0",
+     "last_seen": "2026-12-14",
+     "location": "The Ritz-Carlton Maui Kapalua, Kapalua, Hawaii, United States",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Director of Sales and Marketing",
+     "url": "https://careers.marriott.com/director-of-sales-and-marketing/job/P1-7915948-0"
+    },
+    "P1-7941224-0": {
+     "brand": "W Hotels",
+     "first_seen": "2026-12-14",
+     "id": "P1-7941224-0",
+     "last_seen": "2026-12-14",
+     "location": "W Florence, Florence, Italy",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Director of Sales",
+     "url": "https://careers.marriott.com/director-of-sales/job/P1-7941224-0"
+    },
+    "P1-7942395-0": {
+     "brand": "The Ritz-Carlton",
+     "first_seen": "2026-12-14",
+     "id": "P1-7942395-0",
+     "last_seen": "2026-12-14",
+     "location": "The Ritz-Carlton Vienna, Vienna, Austria",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Marriott (luxury brands)",
+     "title": "Commercial Director (m/f/d)",
+     "url": "https://careers.marriott.com/commercial-director-m-f-d/job/P1-7942395-0"
+    }
+   },
+   "last_ok": "2026-12-14"
+  },
+  "Oetker Collection": {
+   "cache": {},
+   "jobs": {},
+   "last_ok": "2026-12-14"
+  },
+  "Regent (IHG)": {
+   "cache": {},
+   "jobs": {},
+   "last_ok": "2026-12-14"
+  },
+  "Relais & Chateaux": {
+   "cache": {},
+   "jobs": {
+    "744000162068699": {
+     "brand": "Blair Hill Inn",
+     "first_seen": "2026-12-14",
+     "id": "744000162068699",
+     "last_seen": "2026-12-14",
+     "location": "Blair Hill Inn · Greenville, ME, United States",
+     "posted": "2026-11-17",
+     "role": "General Manager",
+     "source": "Relais & Chateaux",
+     "title": "General Manager",
+     "url": "https://jobs.smartrecruiters.com/RelaisChateaux/744000162068699"
+    },
+    "744000163722892": {
+     "brand": "Hôtel Le Place d’Armes",
+     "first_seen": "2026-12-14",
+     "id": "744000163722892",
+     "last_seen": "2026-12-14",
+     "location": "Hôtel Le Place d’Armes · Luxembourg, Luxembourg, Luxembourg",
+     "posted": "2026-11-25",
+     "role": "Hotel Manager",
+     "source": "Relais & Chateaux",
+     "title": "Hotel Manager (H/F) - Hôtel Le Place d'Armes",
+     "url": "https://jobs.smartrecruiters.com/RelaisChateaux/744000163722892"
+    }
+   },
+   "last_ok": "2026-12-14"
+  },
+  "Rosewood": {
+   "cache": {},
+   "jobs": {
+    "429196": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "429196",
+     "last_seen": "2026-12-14",
+     "location": "United States of America · Rosewood Miramar Beach",
+     "posted": "",
+     "role": "Hotel Manager",
+     "source": "Rosewood",
+     "title": "Resort Manager",
+     "url": "https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Executive-Office-Resort-Manager/429196"
+    },
+    "429717": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "429717",
+     "last_seen": "2026-12-14",
+     "location": "Spain · Rosewood Villa Magna",
+     "posted": "",
+     "role": "Hotel Manager",
+     "source": "Rosewood",
+     "title": "Hotel Manager",
+     "url": "https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Madrid-Madrid-Spain-RWVMM-Hotel-Manager/429717"
+    },
+    "430760": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "430760",
+     "last_seen": "2026-12-14",
+     "location": "United Kingdom · Rosewood London",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Rosewood",
+     "title": "Director of Sales",
+     "url": "https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Director-of-Sales/430760"
+    },
+    "430848": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "430848",
+     "last_seen": "2026-12-14",
+     "location": "United States of America · Rosewood Residences Hillsboro",
+     "posted": "",
+     "role": "General Manager",
+     "source": "Rosewood",
+     "title": "General Manager, Rosewood Residences Hillsboro",
+     "url": "https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Boca-Raton-Florida-United-States-Florida-United-States-RRHBB-General-Manager/430848"
+    },
+    "431191": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "431191",
+     "last_seen": "2026-12-14",
+     "location": "Qatar · Rosewood Doha",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Rosewood",
+     "title": "Director of Sales and Marketing",
+     "url": "https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Doha-Ad-Daw-ah-Qatar-RWDHA-Director-of-Commercial/431191"
+    },
+    "431251": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "431251",
+     "last_seen": "2026-12-14",
+     "location": "Mexico · Rosewood Mayakoba",
+     "posted": "",
+     "role": "Hotel Manager",
+     "source": "Rosewood",
+     "title": "Resort Manager",
+     "url": "https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Playa-del-Carmen-Quintana-Roo-Mexico-Resort-Manager/431251"
+    },
+    "431974": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "431974",
+     "last_seen": "2026-12-14",
+     "location": "Italy · Rosewood Rome",
+     "posted": "",
+     "role": "Hotel Manager",
+     "source": "Rosewood",
+     "title": "Hotel Manager",
+     "url": "https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Rome-Italy-RWROM-Hotel-Manager/431974"
+    },
+    "432273": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "432273",
+     "last_seen": "2026-12-14",
+     "location": "Japan · Rosewood Miyakojima",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Rosewood",
+     "title": "Director of Commercial",
+     "url": "https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Miyakojima-Okinawa-Japan-RWMYA-Director-of-Commercial/432273"
+    },
+    "432297": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "432297",
+     "last_seen": "2026-12-14",
+     "location": "United Kingdom · Rosewood London",
+     "posted": "",
+     "role": "Hotel Manager",
+     "source": "Rosewood",
+     "title": "Hotel Manager",
+     "url": "https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/London-United-Kingdom-of-Great-Britain-and-Northern-Ireland-Hotel-Manager/432297"
+    },
+    "432446": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "432446",
+     "last_seen": "2026-12-14",
+     "location": "United States of America · The Carlyle, A Rosewood Hotel",
+     "posted": "",
+     "role": "Hotel Manager",
+     "source": "Rosewood",
+     "title": "Hotel Manager",
+     "url": "https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/New-York-RWCAR-Hotel-Manager/432446"
+    },
+    "432635": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "432635",
+     "last_seen": "2026-12-14",
+     "location": "Hong Kong SAR · Hong Kong Golf and Tennis Academy",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Rosewood",
+     "title": "Director of Commercial",
+     "url": "https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Sai-Kung-Hong-Kong-SAR-Hong-Kong-HKGTA-Director-of-Commercial/432635"
+    }
+   },
+   "last_ok": "2026-12-14"
+  },
+  "Six Senses (IHG)": {
+   "cache": {},
+   "jobs": {
+    "158761": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "158761",
+     "last_seen": "2026-12-14",
+     "location": "Israel",
+     "posted": "2026-11-10",
+     "role": "General Manager",
+     "source": "Six Senses (IHG)",
+     "title": "General Manager- Six Senses Shaharut",
+     "url": "https://fa-evax-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158761"
+    },
+    "163911": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "163911",
+     "last_seen": "2026-12-14",
+     "location": "Oman",
+     "posted": "2026-08-03",
+     "role": "General Manager",
+     "source": "Six Senses (IHG)",
+     "title": "General Manager – Six Senses Zighy Bay, Oman",
+     "url": "https://fa-evax-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/163911"
+    },
+    "168949": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "168949",
+     "last_seen": "2026-12-14",
+     "location": "Saudi Arabia",
+     "posted": "2026-09-21",
+     "role": "Director of Sales & Marketing",
+     "source": "Six Senses (IHG)",
+     "title": "Commercial Director (Cluster) - Six Senses Amalaa",
+     "url": "https://fa-evax-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/168949"
+    },
+    "171592": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "171592",
+     "last_seen": "2026-12-14",
+     "location": "FL, United States",
+     "posted": "2026-12-10",
+     "role": "Director of Sales & Marketing",
+     "source": "Six Senses (IHG)",
+     "title": "Director of Sales - Six Senses & InterContinental Grenada",
+     "url": "https://fa-evax-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/171592"
+    }
+   },
+   "last_ok": "2026-12-14"
+  },
+  "The Peninsula": {
+   "cache": {},
+   "jobs": {
+    "1359731866": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "1359731866",
+     "last_seen": "2026-12-14",
+     "location": "The Peninsula Tokyo, Tokyo",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "The Peninsula",
+     "title": "Director of Sales",
+     "url": "https://careers.hshgroup.com/ThePeninsula/job/Tokyo-Director-of-Sales-13/1359731866/"
+    },
+    "1365879766": {
+     "brand": "",
+     "first_seen": "2026-12-14",
+     "id": "1365879766",
+     "last_seen": "2026-12-14",
+     "location": "The Peninsula Istanbul, Istanbul",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "The Peninsula",
+     "title": "Director of Sales & Marketing",
+     "url": "https://careers.hshgroup.com/ThePeninsula/job/Istanbul-Director-of-Sales-&-Marketing/1365879766/"
+    }
+   },
+   "last_ok": "2026-12-14"
+  }
+ }
+}
