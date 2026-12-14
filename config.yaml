@@ -71,6 +71,8 @@ exclude:
   - '\bdistribution\b'
   - '\bmice\b'
   - '\bweddings?\b'
+  - '\b(chop|steak)house\b'
+  - '\b(lounge|grill|kitchen|caf[eé]|brasserie|trattoria|pool)\b'
 
 sources:
   # ---------- Brands Eric asked for ----------
