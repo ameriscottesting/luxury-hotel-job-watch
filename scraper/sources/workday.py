@@ -9,12 +9,17 @@ def fetch(cfg, http, matcher, cache):
     host, tenant, site = cfg["host"], cfg["tenant"], cfg["site"]
     api = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
     public = cfg.get("public_site", f"https://{host}/en-US/{site}").rstrip("/")
+    # Load the public page first so Workday sets its session cookies, and send
+    # the same headers the site's own search page sends.
+    http.get(public, headers={"Accept": "text/html"})
+    headers = {"Accept": "application/json", "Content-Type": "application/json",
+               "Origin": f"https://{host}", "Referer": public}
     seen, jobs = set(), []
     for q in cfg.get("searches", SEARCHES):
         offset = 0
         while True:
             r = http.post(api, json={"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": q},
-                          headers={"Accept": "application/json"})
+                          headers=headers)
             r.raise_for_status()
             data = r.json()
             posts = data.get("jobPostings") or []

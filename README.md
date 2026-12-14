@@ -13,17 +13,18 @@ Viviana. The email also lists every matching role still open.
 | Sofitel, Raffles, Fairmont, Orient Express, Emblems, Faena, Banyan Tree (Accor) | Accor vacancies sitemap + job pages (Accor's robots.txt rules out search pages) |
 | Relais & Châteaux, Auberge | SmartRecruiters public postings API |
 | Belmond | Workable public jobs API |
-| Six Senses, Regent (IHG) | careers.ihg.com brand pages |
+| Six Senses, Regent (IHG) | IHG's Oracle Recruiting job search JSON |
 | Mandarin Oriental | sitemap + job pages, 5 s between requests (per robots.txt) |
 | The Peninsula | careers.hshgroup.com (SuccessFactors) search pages |
-| Dorchester Collection, Oetker Collection | Talentsoft job lists |
+| Dorchester Collection | Talentsoft job list |
+| Oetker Collection | Teamtailor jobs RSS feed |
 
 ## Changing things
 
 * **Recipients, role titles, brands:** edit `config.yaml`.
 * **Add a brand:** add an entry under `sources:` with one of the existing
   `type`s (most hotel groups use Workday, SmartRecruiters, Workable,
-  SuccessFactors, Avature or Talentsoft). A new platform needs a small adapter
+  SuccessFactors, Oracle, Avature, Teamtailor or Talentsoft). A new platform needs a small adapter
   in `scraper/sources/`.
 * **Run it now:** Actions tab → *Daily luxury hotel job check* → *Run workflow*.
 

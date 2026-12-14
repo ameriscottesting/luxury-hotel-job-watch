@@ -68,6 +68,9 @@ exclude:
   - '\bsenior sales manager\b'
   - '\bsales manager\b'
   - '\bstagione\b'
+  - '\bdistribution\b'
+  - '\bmice\b'
+  - '\bweddings?\b'
 
 sources:
   # ---------- Brands Eric asked for ----------
@@ -106,12 +109,18 @@ sources:
     public_site: https://aman.wd103.myworkdayjobs.com/AmanGroupExternal
 
   - name: Six Senses (IHG)
-    type: ihg
-    brand_path: six-senses
+    type: oracle_orc
+    host: fa-evax-saasfaprod1.fa.ocs.oraclecloud.com
+    site: CX_1
+    keyword: six senses
+    must_contain: six senses
 
   - name: Regent (IHG)
-    type: ihg
-    brand_path: regent
+    type: oracle_orc
+    host: fa-evax-saasfaprod1.fa.ocs.oraclecloud.com
+    site: CX_1
+    keyword: regent
+    must_contain: regent
 
   - name: Mandarin Oriental
     type: mandarin_sitemap
@@ -134,5 +143,5 @@ sources:
     base_url: https://dc-careers.talent-soft.com
 
   - name: Oetker Collection
-    type: talentsoft
-    base_url: https://oetkercollection-career.talent-soft.com
+    type: teamtailor
+    base_url: https://careers.oetkerhotels.com

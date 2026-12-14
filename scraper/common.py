@@ -73,8 +73,11 @@ class PoliteSession:
             try:
                 r = self.s.request(method, url, **kw)
                 if r.status_code in (429, 500, 502, 503, 504) and attempt < retries:
-                    time.sleep(5 * (attempt + 1))
+                    time.sleep(10 * (attempt + 1))
                     continue
+                # Some sites omit the charset; requests then assumes Latin-1.
+                if "charset" not in r.headers.get("Content-Type", "").lower():
+                    r.encoding = "utf-8"
                 return r
             except requests.RequestException as e:  # network blip
                 err = e

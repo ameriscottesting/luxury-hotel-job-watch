@@ -4,8 +4,8 @@ Adapters may pre-filter with `matcher` to avoid fetching irrelevant pages, but
 the final role decision is made in run.py. `cache` is a per-source dict that is
 saved between runs (used to avoid re-fetching detail pages).
 """
-from . import (accor, avature, ihg, mandarin, marriott, smartrecruiters,
-               successfactors, talentsoft, workable, workday)
+from . import (accor, avature, mandarin, marriott, oracle_orc, smartrecruiters,
+               successfactors, talentsoft, teamtailor, workable, workday)
 
 ADAPTERS = {
     "marriott_paradox": marriott.fetch,
@@ -14,7 +14,8 @@ ADAPTERS = {
     "accor_sitemap": accor.fetch,
     "smartrecruiters": smartrecruiters.fetch,
     "workable": workable.fetch,
-    "ihg": ihg.fetch,
+    "oracle_orc": oracle_orc.fetch,
+    "teamtailor": teamtailor.fetch,
     "mandarin_sitemap": mandarin.fetch,
     "successfactors_rmk": successfactors.fetch,
     "talentsoft": talentsoft.fetch,
