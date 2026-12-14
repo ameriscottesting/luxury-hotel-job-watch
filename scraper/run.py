@@ -58,6 +58,8 @@ def main(argv=None) -> int:
     results = []  # per-source summary for the report
     for src in cfg["sources"]:
         name = src["name"]
+        if src.get("enabled", True) is False:
+            continue
         wanted = [w.strip().lower() for w in args.only.split(",") if w.strip()]
         if wanted and not any(w in name.lower() for w in wanted):
             continue
@@ -105,12 +107,13 @@ def main(argv=None) -> int:
 
     if args.dry_run:
         return 0
+    if not (os.environ.get("SMTP_USER") and os.environ.get("SMTP_PASSWORD")):
+        # Don't record anything as "seen" until someone can actually be told about it.
+        log.warning("SMTP_USER / SMTP_PASSWORD not set; no email sent and state not saved")
+        return 0
+    send_email(cfg, subject, html, text)
+    log.info("email sent to %s", ", ".join(cfg["report"]["recipients"]))
     save_state(state)
-    if os.environ.get("SMTP_USER") and os.environ.get("SMTP_PASSWORD"):
-        send_email(cfg, subject, html, text)
-        log.info("email sent to %s", ", ".join(cfg["report"]["recipients"]))
-    else:
-        log.warning("SMTP_USER / SMTP_PASSWORD not set; email not sent")
     return 0
 
 

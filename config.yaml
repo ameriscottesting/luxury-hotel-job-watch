@@ -81,6 +81,9 @@ sources:
     categories: [Property Leadership, Sales & Marketing]
 
   - name: Four Seasons
+    # Workday refuses requests from GitHub's servers (HTTP 429), so this is
+    # off until it runs somewhere else. Set to true to try again.
+    enabled: false
     type: workday
     host: fourseasons.wd3.myworkdayjobs.com
     tenant: fourseasons
@@ -102,6 +105,9 @@ sources:
 
   # ---------- Added brands ----------
   - name: Aman
+    # Workday refuses requests from GitHub's servers (HTTP 429), so this is
+    # off until it runs somewhere else. Set to true to try again.
+    enabled: false
     type: workday
     host: aman.wd103.myworkdayjobs.com
     tenant: aman
