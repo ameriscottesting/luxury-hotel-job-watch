@@ -7,7 +7,7 @@ from bs4 import BeautifulSoup
 from ..common import Job
 
 SEARCHES = ["general manager", "hotel manager", "resort manager", "managing director",
-            "director of sales", "commercial director"]
+            "director of sales", "commercial director", "director of operations"]
 ID_RE = re.compile(r"/(\d+)/?$")
 
 

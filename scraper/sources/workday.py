@@ -9,7 +9,7 @@ from urllib.parse import unquote
 from ..common import Job
 
 SEARCHES = ["general manager", "hotel manager", "resort manager", "managing director",
-            "director of sales", "commercial director"]
+            "director of sales", "commercial director", "director of operations"]
 
 
 def _from_sitemap(cfg, http, public):

@@ -2,8 +2,8 @@
 
 Every morning at about 6:00 AM Bogotá time, a GitHub Action checks the careers
 sites below for **General Manager**, **Hotel Manager / Resort Manager** and
-**Director of Sales & Marketing** roles, and emails the new ones to Eric and
-Viviana. The email also lists every matching role still open.
+**Director of Operations** and **Director of Sales & Marketing** roles, and emails the new ones to Eric, Viviana and
+maldonadoccs@gmail.com. The email also lists every matching role still open.
 
 | Brand | How it is read |
 |---|---|

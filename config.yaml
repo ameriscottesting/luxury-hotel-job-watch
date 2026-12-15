@@ -8,6 +8,7 @@ report:
   recipients:
     - ameriscottesting@gmail.com
     - Viviana.calderon1113@gmail.com
+    - maldonadoccs@gmail.com
   subject_prefix: "Luxury hotel jobs"
   timezone: America/Bogota
 
@@ -27,6 +28,13 @@ roles:
       - '\bresort manager\b'
       - '\bdirecteur (trice )?d.h[ôo]tel\b'
       - '\bdirector(a)? de hotel\b'
+  - name: Director of Operations
+    include:
+      - '\bdirector,? (of )?(hotel |resort )?operations\b'
+      - '\boperations director\b'
+      - '\bdirect(eur|rice) des op[ée]rations\b'
+      - '\bdirector(a)? de operaciones\b'
+      - '\bdirettore (delle )?operazioni\b'
   - name: Director of Sales & Marketing
     include:
       - '\bdirector,? (of )?sales (&|and) marketing\b'
@@ -81,6 +89,7 @@ sources:
     base_url: https://careers.marriott.com
     brands: [The Ritz-Carlton, St. Regis, JW Marriott, EDITION, Bulgari Hotels and Resorts, Luxury Collection, W Hotels]
     categories: [Property Leadership, Sales & Marketing]
+    keywords: [director of operations]
 
   - name: Four Seasons
     # careers.fourseasons.com (Phenom) mirrors the Workday listings; Workday

@@ -60,7 +60,7 @@ def build_report(cfg, results, today):
 
     parts_h = [f'<div style="font-family:Arial,Helvetica,sans-serif;max-width:720px;color:#222">',
                f'<h2 style="font-size:18px;margin:0 0 4px">Luxury hotel roles for Viviana — {today}</h2>',
-               '<p style="color:#666;margin:0 0 12px;font-size:13px">General Manager, Hotel Manager and '
+               '<p style="color:#666;margin:0 0 12px;font-size:13px">General Manager, Hotel Manager, Director of Operations and '
                'Director of Sales &amp; Marketing roles at luxury brands, anywhere in the world.</p>']
     parts_t = [f"Luxury hotel roles for Viviana — {today}"]
 
