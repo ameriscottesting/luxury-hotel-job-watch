@@ -5,6 +5,11 @@ on:
     # 10:50 UTC = 5:50 AM in Bogota (UTC-5, no daylight saving).
     # GitHub often starts scheduled jobs a few minutes late, so this lands around 6:00.
     - cron: "50 10 * * *"
+    # GitHub sometimes drops or badly delays scheduled runs, so there are
+    # backup slots. A backup run exits at once if today's email already went out.
+    - cron: "17 11 * * *"
+    - cron: "43 11 * * *"
+    - cron: "23 12 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
@@ -41,7 +46,8 @@ jobs:
           DRY_RUN: ${{ inputs.dry_run }}
           ONLY: ${{ inputs.only }}
         run: |
-          set -- 
+          set --
+          if [ "${{ github.event_name }}" = "schedule" ]; then set -- --skip-if-sent; fi
           if [ "$DRY_RUN" = "true" ]; then set -- "$@" --dry-run; fi
           if [ -n "$ONLY" ]; then set -- "$@" --only "$ONLY"; fi
           python -m scraper.run "$@"

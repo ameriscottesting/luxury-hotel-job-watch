@@ -44,6 +44,8 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--only", default="")
+    ap.add_argument("--skip-if-sent", action="store_true",
+                    help="exit quietly if today's email already went out (backup schedules)")
     ap.add_argument("--config", default=str(ROOT / "config.yaml"))
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
@@ -54,6 +56,9 @@ def main(argv=None) -> int:
     matcher = RoleMatcher(cfg["roles"], cfg.get("exclude", []))
     http = PoliteSession()
     state = load_state()
+    if args.skip_if_sent and state.get("last_sent") == today:
+        log.info("today's report was already sent; nothing to do")
+        return 0
 
     results = []  # per-source summary for the report
     for src in cfg["sources"]:
@@ -113,6 +118,7 @@ def main(argv=None) -> int:
         return 0
     send_email(cfg, subject, html, text)
     log.info("email sent to %s", ", ".join(cfg["report"]["recipients"]))
+    state["last_sent"] = today
     save_state(state)
     return 0
 
