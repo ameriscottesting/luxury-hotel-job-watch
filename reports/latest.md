@@ -1,26 +1,30 @@
-Luxury hotel roles for Viviana — 2026-12-16
+Luxury hotel roles for Viviana — 2026-12-17
 
 # New since yesterday
 
-## General Manager (1)
-- General Manager (co-located w/Residences), The St. Regis Chicago — Marriott (luxury brands) · The St. Regis Chicago, CHICAGO, Illinois, United States
-  https://careers.marriott.com/general-manager-co-located-w-residences-the-st-regis-chicago/job/P1-7957398-0
-
 ## Hotel Manager (1)
-- Hotel Manager — Four Seasons
-  https://careers.fourseasons.com/us/en/job/REQ10401298/Hotel-Manager
+- Directeur d'Hôtel (H/F) — Relais & Chateaux · Hauts de Sancerre · Sancerre, Centre-Val de Loire, France
+  https://jobs.smartrecruiters.com/RelaisChateaux/744000167453504
 
-## Director of Sales & Marketing (3)
-- Director of Sales - Resort Okinawa — Four Seasons · Four Seasons Okinawa, Okinawa, Japan
-  https://careers.fourseasons.com/us/en/job/REQ10392032/Director-of-Sales-Resort-Okinawa
-- Global Director of Sales, North America (Luxury Leisure; East Coast USA & Canada) — Kempinski · Remote · New York
-  https://kempinski.pinpointhq.com/en/postings/c1bab929-ec57-4b65-b004-a0f11c38bd87
-- Director of Sales - Waldorf Astoria Sydney — Waldorf Astoria (Hilton) · Sydney, New South Wales, Australia
-  https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/235366
+## Director of Operations (1)
+- Director of Operations i/c Rooms Division — Dorchester Collection · The Beverly Hills Hotel
+  https://dc-careers.talent-soft.com/job/job-director-of-operations-i-c-rooms-division_6701.aspx
 
-# Still open from earlier (129)
+## Director of Sales & Marketing (5)
+- Director of Sales — Four Seasons
+  https://careers.fourseasons.com/us/en/job/REQ10401147/Director-of-Sales
+- Director of Sales & Marketing — Kempinski · Villa Rosa Kempinski · Kenya - Nairobi
+  https://kempinski.pinpointhq.com/en/postings/58262d1b-b5ca-420b-9851-06304c72532b
+- Director of Sales — Marriott (luxury brands) · The St. Regis Al Mouj Muscat Resort, Muscat, Oman
+  https://careers.marriott.com/director-of-sales/job/P1-7961260-0
+- Director of Sales — Marriott (luxury brands) · The St. Regis Bal Harbour Resort, Bal Harbour, Florida, United States
+  https://careers.marriott.com/director-of-sales/job/P1-7966468-0
+- Director of Sales — Marriott (luxury brands) · JW Marriott Hotel New Delhi Aerocity, New Delhi, Delhi, India
+  https://careers.marriott.com/director-of-sales/job/P1-7968295-0
 
-## General Manager (37)
+# Still open from earlier (132)
+
+## General Manager (38)
 - Cluster General Manager - Sofitel London St James & Sofitel Legend The Grand Amsterdam — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Sofitel London St James Hotel, London, United Kingdom
   https://careers.accor.com/global/en/job/cluster-general-manager-sofitel-london-st-james-and-sofitel-legend-the-grand-amsterdam-in-sofitel-london-st-james-hotel-london-united-kingdo-jid-120664
 - General Manager - Fairmont Le Chateau Frontenac — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Fairmont Le Château Frontenac, Québec City, Canada
@@ -51,6 +55,8 @@ Luxury hotel roles for Viviana — 2026-12-16
   https://kempinski.pinpointhq.com/en/postings/e9ff9202-bca6-4403-84fc-0456a53bb1e4
 - General Manager - Kempinski Hotel Suzhou, China — Kempinski · Kempinski Hotel Suzhou · China - Suzhou
   https://kempinski.pinpointhq.com/en/postings/ee146695-fce8-445d-b8f8-3e17bf522592
+- General Manager (co-located w/Residences), The St. Regis Chicago — Marriott (luxury brands) · The St. Regis Chicago, CHICAGO, Illinois, United States
+  https://careers.marriott.com/general-manager-co-located-w-residences-the-st-regis-chicago/job/P1-7957398-0
 - General Manager -  Excelsior Hotel Gallia a Luxury Collection Hotel Milan — Marriott (luxury brands) · Excelsior Hotel Gallia a Luxury Collection Hotel Milan, Milan, Milano, Italy
   https://careers.marriott.com/general-manager-excelsior-hotel-gallia-a-luxury-collection-hotel-milan/job/P1-7441751-0
 - General Manager - The Ritz Carlton Berlin — Marriott (luxury brands) · The Ritz-Carlton Berlin, Berlin, Berlin, Germany
@@ -117,6 +123,8 @@ Luxury hotel roles for Viviana — 2026-12-16
   https://apply.workable.com/belmond-uk-ltd/j/B5ADF1AA41/
 - Hotel Manager — Four Seasons
   https://careers.fourseasons.com/us/en/job/REQ10401100/Hotel-Manager
+- Hotel Manager — Four Seasons
+  https://careers.fourseasons.com/us/en/job/REQ10401298/Hotel-Manager
 - Hotel Manager — Kempinski · Kempinski Hotel Gold Coast City Accra · Ghana - Accra
   https://kempinski.pinpointhq.com/en/postings/d1617743-e781-480f-b242-4813765cf8de
 - Hotel Manager — Kempinski · Kempinski Msasa Lodge, Lake Manyara · Tanzania - Manyara
@@ -137,10 +145,10 @@ Luxury hotel roles for Viviana — 2026-12-16
   https://careers.marriott.com/resort-manager/job/P1-7790800-0
 - Hotel Manager (H/F) - Hôtel Le Place d'Armes — Relais & Chateaux · Hôtel Le Place d’Armes · Luxembourg, Luxembourg, Luxembourg
   https://jobs.smartrecruiters.com/RelaisChateaux/744000163722892
-- Hotel Manager — Rosewood · United Kingdom · Rosewood London
-  https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/London-United-Kingdom-of-Great-Britain-and-Northern-Ireland-Hotel-Manager/432297
 - Hotel Manager — Rosewood · Spain · Rosewood Villa Magna
   https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Madrid-Madrid-Spain-RWVMM-Hotel-Manager/429717
+- Hotel Manager — Rosewood · United Kingdom · Rosewood London
+  https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/London-United-Kingdom-of-Great-Britain-and-Northern-Ireland-Hotel-Manager/432297
 - Hotel Manager — Rosewood · Italy · Rosewood Rome
   https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Rome-Italy-RWROM-Hotel-Manager/431974
 - Hotel Manager — Rosewood · United States of America · The Carlyle, A Rosewood Hotel
@@ -149,8 +157,6 @@ Luxury hotel roles for Viviana — 2026-12-16
   https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Executive-Office-Resort-Manager/429196
 - Resort Manager — Rosewood · Mexico · Rosewood Mayakoba
   https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Playa-del-Carmen-Quintana-Roo-Mexico-Resort-Manager/431251
-- Hotel Manager - Waldorf Astoria Tokyo Nihonbashi — Waldorf Astoria (Hilton) · Japan
-  https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/217388
 
 ## Director of Operations (8)
 - Director of Operations - Rooms — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Sofitel Brisbane Central, Brisbane City, Australia
@@ -170,7 +176,7 @@ Luxury hotel roles for Viviana — 2026-12-16
 - Director, Operations Finance EAPAC - Six Senses - Thailand based — Six Senses (IHG) · Thailand
   https://fa-evax-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172694
 
-## Director of Sales & Marketing (57)
+## Director of Sales & Marketing (59)
 - Directeur Commercial (F/H) — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Sofitel Agadir Thalassa sea & spa, Agadir, Morocco
   https://careers.accor.com/global/en/job/directeur-commercial-f-h-in-sofitel-agadir-thalassa-sea-and-spa-agadir-morocco-jid-116584
 - Director of Sales — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Fairmont Dallas, Dallas, United States
@@ -187,10 +193,10 @@ Luxury hotel roles for Viviana — 2026-12-16
   https://careers.fourseasons.com/us/en/job/REQ10384539/Area-Commercial-Director-Greater-China
 - Commercial Director — Four Seasons · Four Seasons Jackson Hole, Teton Village, United States of America
   https://careers.fourseasons.com/us/en/job/REQ10396057/Commercial-Director
-- Director of Sales — Four Seasons · Four Seasons Hotel Jakarta at Capital Place, Jakarta, Indonesia
-  https://careers.fourseasons.com/us/en/job/REQ10396378/Director-of-Sales
 - Director of Sales — Four Seasons · Four Seasons Budapest, Budapest, Hungary
   https://careers.fourseasons.com/us/en/job/REQ10384569/Director-of-Sales
+- Director of Sales — Four Seasons · Four Seasons Hotel Jakarta at Capital Place, Jakarta, Indonesia
+  https://careers.fourseasons.com/us/en/job/REQ10396378/Director-of-Sales
 - Director of Sales — Four Seasons · Four Seasons Shenzhen, Shenzhen, China
   https://careers.fourseasons.com/us/en/job/REQ10384553/Director-of-Sales
 - Director of Sales — Four Seasons · Four Seasons Chicago, Chicago, United States of America
@@ -201,12 +207,14 @@ Luxury hotel roles for Viviana — 2026-12-16
   https://careers.fourseasons.com/us/en/job/REQ10401162/Director-of-Sales
 - Director of Sales — Four Seasons · Four Seasons Fort Lauderdale, Fort Lauderdale, United States of America
   https://careers.fourseasons.com/us/en/job/REQ10396999/Director-of-Sales
-- Senior Commercial Director — Four Seasons · Four Seasons Athens Astir Palace, Vouliagmeni, Greece
-  https://careers.fourseasons.com/us/en/job/REQ10400796/Senior-Commercial-Director
+- Director of Sales - Resort Okinawa — Four Seasons · Four Seasons Okinawa, Okinawa, Japan
+  https://careers.fourseasons.com/us/en/job/REQ10392032/Director-of-Sales-Resort-Okinawa
 - Senior Commercial Director — Four Seasons · Four Seasons Bosphorus, Istanbul, Türkiye
   https://careers.fourseasons.com/us/en/job/REQ10397212/Senior-Commercial-Director
 - Director of Sales — Kempinski · Kempinski Hotel Mall of the Emirates · United Arab Emirates - Dubai
   https://kempinski.pinpointhq.com/en/postings/772f773c-246e-4d9c-b7eb-e175b0ab6f07
+- Global Director of Sales, North America (Luxury Leisure; East Coast USA & Canada) — Kempinski · Remote · New York
+  https://kempinski.pinpointhq.com/en/postings/c1bab929-ec57-4b65-b004-a0f11c38bd87
 - Commercial Director - The Rawai Phuket LXR Hotels & Resorts — LXR (Hilton) · Phuket, Thailand
   https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/219491
 - Director of Commercial Strategy — Mandarin Oriental · Cortina d'Ampezzo, IT
@@ -281,27 +289,29 @@ Luxury hotel roles for Viviana — 2026-12-16
   https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/227080
 - Commercial Director - Waldorf Astoria Tokyo Nihonbashi — Waldorf Astoria (Hilton) · Tokyo, Japan
   https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/228402
+- Director of Sales - Waldorf Astoria Sydney — Waldorf Astoria (Hilton) · Sydney, New South Wales, Australia
+  https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/235366
 - Waldorf Astoria Osaka - Director of Sales — Waldorf Astoria (Hilton) · Osaka-Shi, Osaka, Japan
   https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/222315
 - 【Waldorf Astoria Tokyo Nihonbashi】Director of Sales — Waldorf Astoria (Hilton) · Tokyo, Japan
   https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/222125
 
 ---
-Marriott (luxury brands): 256 listings checked, 52 matching
-Four Seasons: 23 listings checked, 15 matching
-Rosewood: 178 listings checked, 10 matching
-Accor (Sofitel, Raffles, Fairmont, Orient Express): 25 listings checked, 17 matching
-Relais & Chateaux: 621 listings checked, 2 matching
+Marriott (luxury brands): 267 listings checked, 55 matching
+Four Seasons: 24 listings checked, 15 matching
+Rosewood: 176 listings checked, 10 matching
+Accor (Sofitel, Raffles, Fairmont, Orient Express): 26 listings checked, 17 matching
+Relais & Chateaux: 662 listings checked, 3 matching
 Six Senses (IHG): 205 listings checked, 5 matching
-Regent (IHG): 63 listings checked, 0 matching
-Mandarin Oriental: 7 listings checked, 5 matching
-The Peninsula: 103 listings checked, 2 matching
-Belmond: 398 listings checked, 2 matching
-Auberge Collection: 509 listings checked, 3 matching
-Dorchester Collection: 193 listings checked, 0 matching
+Regent (IHG): 64 listings checked, 0 matching
+Mandarin Oriental: 8 listings checked, 5 matching
+The Peninsula: 104 listings checked, 2 matching
+Belmond: 397 listings checked, 2 matching
+Auberge Collection: 502 listings checked, 3 matching
+Dorchester Collection: 195 listings checked, 1 matching
 Oetker Collection: 100 listings checked, 0 matching
 Cheval Blanc (LVMH): 67 listings checked, 0 matching
-Kempinski: 226 listings checked, 7 matching
-Waldorf Astoria (Hilton): 391 listings checked, 8 matching
-Conrad (Hilton): 294 listings checked, 5 matching
-LXR (Hilton): 32 listings checked, 1 matching
+Kempinski: 228 listings checked, 8 matching
+Waldorf Astoria (Hilton): 387 listings checked, 7 matching
+Conrad (Hilton): 299 listings checked, 5 matching
+LXR (Hilton): 35 listings checked, 1 matching
