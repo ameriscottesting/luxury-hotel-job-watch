@@ -1,6 +1,7 @@
 """Mandarin Oriental careers. robots.txt disallows the search/API endpoints and
 asks for a 5s crawl delay, so we read the sitemap, pre-filter slugs by role and
 confirm each candidate's job page is live. Details are cached between runs."""
+import logging
 import json
 import re
 from urllib.parse import urlparse
@@ -8,6 +9,8 @@ from urllib.parse import urlparse
 from bs4 import BeautifulSoup
 
 from ..common import Job
+
+log = logging.getLogger(__name__)
 
 LOC_RE = re.compile(r"<loc>(.*?)</loc>")
 
@@ -55,7 +58,12 @@ def fetch(cfg, http, matcher, cache):
             continue
         live.add(slug)
         if slug not in details:
-            details[slug] = _detail(http, url) or {}
+            try:
+                got = _detail(http, url)
+            except Exception as e:  # one slow page must not sink the whole source
+                log.warning("skipping %s this run: %s", url, e)
+                continue
+            details[slug] = got or {}
         d = details[slug]
         if not d.get("title"):
             continue

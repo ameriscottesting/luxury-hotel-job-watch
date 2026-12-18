@@ -3,12 +3,15 @@
 Job URLs in the public sitemaps look like /us/en/job/REQ10401100/Hotel-Manager,
 so we pre-filter by the title in the URL and read only matching job pages
 (JSON-LD JobPosting + the property name from the page data). Cached."""
+import logging
 import json
 import re
 
 from bs4 import BeautifulSoup
 
 from ..common import Job
+
+log = logging.getLogger(__name__)
 
 LOC_RE = re.compile(r"<loc>(.*?)</loc>")
 JOB_RE = re.compile(r"/job/([^/]+)/([^/?#]+)")
@@ -61,7 +64,12 @@ def fetch(cfg, http, matcher, cache):
             continue
         live.add(jid)
         if jid not in details:
-            details[jid] = _detail(http, url) or {"title": slug.replace("-", " "), "location": "", "posted": ""}
+            try:
+                got = _detail(http, url)
+            except Exception as e:  # one slow page must not sink the whole source
+                log.warning("skipping %s this run: %s", url, e)
+                continue
+            details[jid] = got or {"title": slug.replace("-", " "), "location": "", "posted": ""}
         d = details[jid]
         jobs.append(Job(source=cfg["name"], id=jid, title=d["title"], url=url,
                         location=d.get("location", ""), posted=d.get("posted", "")))

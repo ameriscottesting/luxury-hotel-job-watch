@@ -1,12 +1,15 @@
 """Accor careers (Attrax). Accor's robots.txt disallows crawling search result
 pages, so we read the public vacancies sitemap, pre-filter slugs by role, then
 read each candidate's job page (JSON-LD JobPosting). Details are cached."""
+import logging
 import json
 import re
 
 from bs4 import BeautifulSoup
 
 from ..common import Job
+
+log = logging.getLogger(__name__)
 
 LOC_RE = re.compile(r"<url>\s*<loc>(.*?)</loc>(?:\s*<lastmod>(.*?)</lastmod>)?", re.S)
 JID_RE = re.compile(r"-jid-(\d+)/?$")
@@ -49,7 +52,12 @@ def fetch(cfg, http, matcher, cache):
             continue
         live.add(jid)
         if jid not in details:
-            details[jid] = _detail(http, url) or {"title": "", "location": "", "posted": ""}
+            try:
+                got = _detail(http, url)
+            except Exception as e:  # one slow page must not sink the whole source
+                log.warning("skipping %s this run: %s", url, e)
+                continue
+            details[jid] = got or {"title": "", "location": "", "posted": ""}
         d = details[jid]
         if not d.get("title"):
             continue
