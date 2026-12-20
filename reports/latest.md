@@ -1,14 +1,10 @@
-Luxury hotel roles for Viviana — 2026-12-19
+Luxury hotel roles for Viviana — 2026-12-20
 
-# New since yesterday
+No new matching roles since yesterday.
 
-## Director of Operations (1)
-- Director of Hotel Operations — Marriott (luxury brands) · The St. Regis Abu Dhabi, Abu dhabi, United Arab Emirates
-  https://careers.marriott.com/director-of-hotel-operations/job/P1-7982868-0
+# Still open from earlier (139)
 
-# Still open from earlier (140)
-
-## General Manager (38)
+## General Manager (37)
 - Cluster General Manager - Sofitel London St James & Sofitel Legend The Grand Amsterdam — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Sofitel London St James Hotel, London, United Kingdom
   https://careers.accor.com/global/en/job/cluster-general-manager-sofitel-london-st-james-and-sofitel-legend-the-grand-amsterdam-in-sofitel-london-st-james-hotel-london-united-kingdo-jid-120664
 - General Manager - Fairmont Le Chateau Frontenac — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Fairmont Le Château Frontenac, Québec City, Canada
@@ -29,8 +25,6 @@ Luxury hotel roles for Viviana — 2026-12-19
   https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/228600
 - General Manager - Conrad Los Angeles — Conrad (Hilton) · Los Angeles, CA, United States
   https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/229098
-- General Manager (Belize) — Four Seasons · Property/Office
-  https://careers.fourseasons.com/us/en/job/REQ10395651/General-Manager-Belize
 - Area General Manager — Kempinski · Kempinski Longosa Lodge, Serengeti · Tanzania - Serengeti 
   https://kempinski.pinpointhq.com/en/postings/7e747787-3486-4984-9e0b-177741773632
 - General Manager - Kempinski Hotel Nanjing, China — Kempinski · Kempinski Hotel Nanjing · China - Nanjing
@@ -135,26 +129,28 @@ Luxury hotel roles for Viviana — 2026-12-19
   https://jobs.smartrecruiters.com/RelaisChateaux/744000167453504
 - Hotel Manager (H/F) - Hôtel Le Place d'Armes — Relais & Chateaux · Hôtel Le Place d’Armes · Luxembourg, Luxembourg, Luxembourg
   https://jobs.smartrecruiters.com/RelaisChateaux/744000163722892
-- Hotel Manager — Rosewood · United States of America · The Carlyle, A Rosewood Hotel
-  https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/New-York-RWCAR-Hotel-Manager/432446
-- Hotel Manager — Rosewood · Italy · Rosewood Rome
-  https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Rome-Italy-RWROM-Hotel-Manager/431974
 - Hotel Manager — Rosewood · United Kingdom · Rosewood London
   https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/London-United-Kingdom-of-Great-Britain-and-Northern-Ireland-Hotel-Manager/432297
 - Hotel Manager — Rosewood · Spain · Rosewood Villa Magna
   https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Madrid-Madrid-Spain-RWVMM-Hotel-Manager/429717
+- Hotel Manager — Rosewood · Italy · Rosewood Rome
+  https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Rome-Italy-RWROM-Hotel-Manager/431974
+- Hotel Manager — Rosewood · United States of America · The Carlyle, A Rosewood Hotel
+  https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/New-York-RWCAR-Hotel-Manager/432446
 - Resort Manager — Rosewood · United States of America · Rosewood Miramar Beach
   https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Executive-Office-Resort-Manager/429196
 - Resort Manager — Rosewood · Mexico · Rosewood Mayakoba
   https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Playa-del-Carmen-Quintana-Roo-Mexico-Resort-Manager/431251
 
-## Director of Operations (10)
+## Director of Operations (11)
 - Director of Operations - Rooms — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Sofitel Brisbane Central, Brisbane City, Australia
   https://careers.accor.com/global/en/job/director-of-operations-rooms-in-sofitel-brisbane-central-brisbane-city-australia-jid-119836
 - Director of Operations i/c Rooms Division — Dorchester Collection · The Beverly Hills Hotel
   https://dc-careers.talent-soft.com/job/job-director-of-operations-i-c-rooms-division_6701.aspx
 - Director of Operations - Terrace Boulud — Mandarin Oriental · Hong Kong, HK
   https://careers.mandarinoriental.com/jobs/director-of-operations-terrace-boulud-hong-kong-hong-kong-island-02b575a4-dc0c-480d-8a54-0f5a4623a4b4
+- Director of Hotel Operations — Marriott (luxury brands) · The St. Regis Abu Dhabi, Abu dhabi, United Arab Emirates
+  https://careers.marriott.com/director-of-hotel-operations/job/P1-7982868-0
 - Director of Operations — Marriott (luxury brands) · The Sira a Luxury Collection Resort and Spa Lombok, Lombok, West Nusa Tenggara, Indonesia
   https://careers.marriott.com/director-of-operations/job/P1-7683198-0
 - Director of Operations — Marriott (luxury brands) · The St. Regis Istanbul, Istanbul, Turkey
@@ -170,7 +166,7 @@ Luxury hotel roles for Viviana — 2026-12-19
 - Director, Operations Finance EAPAC - Six Senses - Thailand based — Six Senses (IHG) · Thailand
   https://fa-evax-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172694
 
-## Director of Sales & Marketing (62)
+## Director of Sales & Marketing (61)
 - Directeur Commercial (F/H) — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Sofitel Agadir Thalassa sea & spa, Agadir, Morocco
   https://careers.accor.com/global/en/job/directeur-commercial-f-h-in-sofitel-agadir-thalassa-sea-and-spa-agadir-morocco-jid-116584
 - Director of Sales — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Fairmont Dallas, Dallas, United States
@@ -191,16 +187,14 @@ Luxury hotel roles for Viviana — 2026-12-19
   https://careers.fourseasons.com/us/en/job/REQ10396378/Director-of-Sales
 - Director of Sales — Four Seasons · Four Seasons Budapest, Budapest, Hungary
   https://careers.fourseasons.com/us/en/job/REQ10384569/Director-of-Sales
+- Director of Sales — Four Seasons
+  https://careers.fourseasons.com/us/en/job/REQ10401147/Director-of-Sales
 - Director of Sales — Four Seasons · Four Seasons Shenzhen, Shenzhen, China
   https://careers.fourseasons.com/us/en/job/REQ10384553/Director-of-Sales
 - Director of Sales — Four Seasons · Four Seasons Boston, Boston, United States of America
   https://careers.fourseasons.com/us/en/job/REQ10392162/Director-of-Sales
-- Director of Sales — Four Seasons
-  https://careers.fourseasons.com/us/en/job/REQ10401162/Director-of-Sales
 - Director of Sales — Four Seasons · Four Seasons Fort Lauderdale, Fort Lauderdale, United States of America
   https://careers.fourseasons.com/us/en/job/REQ10396999/Director-of-Sales
-- Director of Sales - Resort Okinawa — Four Seasons · Four Seasons Okinawa, Okinawa, Japan
-  https://careers.fourseasons.com/us/en/job/REQ10392032/Director-of-Sales-Resort-Okinawa
 - Senior Commercial Director — Four Seasons · Four Seasons Bosphorus, Istanbul, Türkiye
   https://careers.fourseasons.com/us/en/job/REQ10397212/Senior-Commercial-Director
 - Director of Sales — Kempinski · Kempinski Hotel Mall of the Emirates · United Arab Emirates - Dubai
@@ -297,21 +291,21 @@ Luxury hotel roles for Viviana — 2026-12-19
   https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/222125
 
 ---
-Marriott (luxury brands): 290 listings checked, 58 matching
-Four Seasons: 21 listings checked, 13 matching
-Rosewood: 180 listings checked, 10 matching
-Accor (Sofitel, Raffles, Fairmont, Orient Express): 26 listings checked, 16 matching
-Relais & Chateaux: 672 listings checked, 3 matching
+Marriott (luxury brands): 291 listings checked, 58 matching
+Four Seasons: 18 listings checked, 11 matching
+Rosewood: 179 listings checked, 10 matching
+Accor (Sofitel, Raffles, Fairmont, Orient Express): 27 listings checked, 16 matching
+Relais & Chateaux: 663 listings checked, 3 matching
 Six Senses (IHG): 206 listings checked, 5 matching
 Regent (IHG): 64 listings checked, 0 matching
 Mandarin Oriental: 9 listings checked, 6 matching
 The Peninsula: 98 listings checked, 2 matching
 Belmond: 393 listings checked, 2 matching
-Auberge Collection: 508 listings checked, 3 matching
+Auberge Collection: 509 listings checked, 3 matching
 Dorchester Collection: 198 listings checked, 1 matching
 Oetker Collection: 100 listings checked, 0 matching
-Cheval Blanc (LVMH): 73 listings checked, 0 matching
+Cheval Blanc (LVMH): 79 listings checked, 0 matching
 Kempinski: 228 listings checked, 8 matching
-Waldorf Astoria (Hilton): 380 listings checked, 8 matching
+Waldorf Astoria (Hilton): 375 listings checked, 8 matching
 Conrad (Hilton): 307 listings checked, 5 matching
-LXR (Hilton): 33 listings checked, 1 matching
+LXR (Hilton): 34 listings checked, 1 matching
