@@ -1,20 +1,30 @@
-Luxury hotel roles for Viviana — 2026-12-22
+Luxury hotel roles for Viviana — 2026-12-23
 
 # New since yesterday
 
-## General Manager (1)
-- General Manager - Conrad, Pune — Conrad (Hilton) · Pune, Maharashtra, India
-  https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236109
+## General Manager (2)
+- Residences General Manager, The Ritz-Carlton Residences Sarasota Bay — Marriott (luxury brands) · The Ritz-Carlton Residences Sarasota Bay, SARASOTA, Florida, United States
+  https://careers.marriott.com/residences-general-manager-the-ritz-carlton-residences-sarasota-bay/job/P1-8017262-0
+- General Manager, Lex Yard - Waldorf Astoria New York — Waldorf Astoria (Hilton) · New York City, NY, United States
+  https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/235990
 
-## Director of Sales & Marketing (2)
-- Director of Sales - Sofitel Cairo Downtown Nile — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Sofitel Cairo Downtown Nile, Cairo, Egypt
-  https://careers.accor.com/global/en/job/director-of-sales-sofitel-cairo-downtown-nile-in-sofitel-cairo-downtown-nile-cairo-egypt-jid-121315
-- Senior Director of Sales - The Athenee Hotel a Luxury Collection Hotel Bangkok — Marriott (luxury brands) · The Athenee Hotel a Luxury Collection Hotel Bangkok, Bangkok, East Java, Thailand
-  https://careers.marriott.com/senior-director-of-sales-the-athenee-hotel-a-luxury-collection-hotel-bangkok/job/P1-7992839-0
+## Director of Operations (2)
+- Director of Operations — Marriott (luxury brands) · W Hyderabad Hitec City, Hyderabad, Telangana, India
+  https://careers.marriott.com/director-of-operations/job/P1-8017701-0
+- Director of Operations — Rosewood · New Zealand · Rosewood Matakauri
+  https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Director-of-Operations/432960
 
-# Still open from earlier (138)
+## Director of Sales & Marketing (3)
+- Director of Sales — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Sofitel Dubai Downtown, Dubai, United Arab Emirates
+  https://careers.accor.com/global/en/job/director-of-sales-in-sofitel-dubai-downtown-dubai-united-arab-emirates-jid-121429
+- Director of Sales (HOD) — Kempinski · Kempinski Hotel & Residences Palm Jumeirah · United Arab Emirates - Dubai
+  https://kempinski.pinpointhq.com/en/postings/7fdee5ce-5e6c-4d0f-9088-f8b240276fef
+- Director of Sales - Hotel Bristol, a Luxury Collection Hotel, Vienna — Marriott (luxury brands) · Hotel Bristol a Luxury Collection Hotel Vienna, Vienna, Austria
+  https://careers.marriott.com/director-of-sales-hotel-bristol-a-luxury-collection-hotel-vienna/job/P1-8011821-0
 
-## General Manager (38)
+# Still open from earlier (141)
+
+## General Manager (39)
 - Cluster General Manager - Sofitel London St James & Sofitel Legend The Grand Amsterdam — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Sofitel London St James Hotel, London, United Kingdom
   https://careers.accor.com/global/en/job/cluster-general-manager-sofitel-london-st-james-and-sofitel-legend-the-grand-amsterdam-in-sofitel-london-st-james-hotel-london-united-kingdo-jid-120664
 - General Manager - Fairmont Le Chateau Frontenac — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Fairmont Le Château Frontenac, Québec City, Canada
@@ -35,6 +45,8 @@ Luxury hotel roles for Viviana — 2026-12-22
   https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/228600
 - General Manager - Conrad Los Angeles — Conrad (Hilton) · Los Angeles, CA, United States
   https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/229098
+- General Manager - Conrad, Pune — Conrad (Hilton) · Pune, Maharashtra, India
+  https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236109
 - General Manager (Belize) — Four Seasons · Property/Office
   https://careers.fourseasons.com/us/en/job/REQ10395651/General-Manager-Belize
 - Area General Manager — Kempinski · Kempinski Longosa Lodge, Serengeti · Tanzania - Serengeti 
@@ -92,7 +104,7 @@ Luxury hotel roles for Viviana — 2026-12-22
 - General Manager - Waldorf Astoria Seychelles Platte Island — Waldorf Astoria (Hilton) · Seychelles
   https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/235797
 
-## Hotel Manager (27)
+## Hotel Manager (28)
 - Hotel Manager — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Fairmont Royal Palm Marrakech, Marrakesh, Morocco
   https://careers.accor.com/global/en/job/hotel-manager-in-fairmont-royal-palm-marrakech-marrakesh-morocco-jid-115232
 - Hotel Manager — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Fairmont Hotel Vancouver, Vancouver, Canada
@@ -109,6 +121,10 @@ Luxury hotel roles for Viviana — 2026-12-22
   https://jobs.smartrecruiters.com/AubergeCollection/744000166547469
 - Resort Manager — Auberge Collection · Bishop's Lodge · Santa Fe, NM, United States
   https://jobs.smartrecruiters.com/AubergeCollection/744000166027862
+- Hotel Manager - Hotel Splendido, a Belmond Hotel Portofino — Belmond · Portofino, Italy
+  https://apply.workable.com/belmond-uk-ltd/j/2606A811D9/
+- Resort Manager — Belmond · The Valley, Anguilla
+  https://apply.workable.com/belmond-uk-ltd/j/B5ADF1AA41/
 - Hotel Manager — Four Seasons
   https://careers.fourseasons.com/us/en/job/REQ10401100/Hotel-Manager
 - Hotel Manager — Kempinski · Kempinski Hotel Gold Coast City Accra · Ghana - Accra
@@ -119,10 +135,10 @@ Luxury hotel roles for Viviana — 2026-12-22
   https://careers.marriott.com/hotel-manager/job/45A1BA7EF5D628654C4340CD46049E8F
 - Hotel Manager — Marriott (luxury brands) · The St. Regis Baku, Baku, Azerbaijan
   https://careers.marriott.com/hotel-manager/job/P1-7698004-0
-- Hotel Manager — Marriott (luxury brands) · W Bangkok, Bangkok, Bangkok, Thailand
-  https://careers.marriott.com/hotel-manager/job/P1-7981325-0
 - Hotel Manager — Marriott (luxury brands) · The St. Regis Goa Resort, Goa, India
   https://careers.marriott.com/hotel-manager/job/P1-7633561-0
+- Hotel Manager - W Bangkok — Marriott (luxury brands) · W Bangkok, Bangkok, Bangkok, Thailand
+  https://careers.marriott.com/hotel-manager-w-bangkok/job/P1-7981325-0
 - Hotel Manager 副總經理 — Marriott (luxury brands) · W Taipei, Taipei, Taipei, Taiwan, Province of China
   https://careers.marriott.com/hotel-manager-副總經理/job/P1-7827197-0
 - Hotel Manager, Dorado Beach a Ritz-Carlton Reserve — Marriott (luxury brands) · Dorado Beach a Ritz-Carlton Reserve, Dorado, Puerto Rico, United States
@@ -133,24 +149,20 @@ Luxury hotel roles for Viviana — 2026-12-22
   https://careers.marriott.com/resort-manager/job/P1-7790800-0
 - Directeur d'Hôtel (H/F) — Relais & Chateaux · Hauts de Sancerre · Sancerre, Centre-Val de Loire, France
   https://jobs.smartrecruiters.com/RelaisChateaux/744000168042209
-- Hotel Manager (H/F) - Hôtel Le Place d'Armes — Relais & Chateaux · Hôtel Le Place d’Armes · Luxembourg, Luxembourg, Luxembourg
-  https://jobs.smartrecruiters.com/RelaisChateaux/744000163722892
-- Hotel Manager — Rosewood · United Kingdom · Rosewood London
-  https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/London-United-Kingdom-of-Great-Britain-and-Northern-Ireland-Hotel-Manager/432297
-- Hotel Manager — Rosewood · Spain · Rosewood Villa Magna
-  https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Madrid-Madrid-Spain-RWVMM-Hotel-Manager/429717
 - Hotel Manager — Rosewood · Italy · Rosewood Rome
   https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Rome-Italy-RWROM-Hotel-Manager/431974
 - Hotel Manager — Rosewood · United States of America · The Carlyle, A Rosewood Hotel
   https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/New-York-RWCAR-Hotel-Manager/432446
+- Hotel Manager — Rosewood · Spain · Rosewood Villa Magna
+  https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Madrid-Madrid-Spain-RWVMM-Hotel-Manager/429717
+- Hotel Manager — Rosewood · United Kingdom · Rosewood London
+  https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/London-United-Kingdom-of-Great-Britain-and-Northern-Ireland-Hotel-Manager/432297
 - Resort Manager — Rosewood · United States of America · Rosewood Miramar Beach
   https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Executive-Office-Resort-Manager/429196
 - Resort Manager — Rosewood · Mexico · Rosewood Mayakoba
   https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Playa-del-Carmen-Quintana-Roo-Mexico-Resort-Manager/431251
 
-## Director of Operations (10)
-- Director of Operations - Rooms — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Sofitel Brisbane Central, Brisbane City, Australia
-  https://careers.accor.com/global/en/job/director-of-operations-rooms-in-sofitel-brisbane-central-brisbane-city-australia-jid-119836
+## Director of Operations (9)
 - Director of Operations i/c Rooms Division — Dorchester Collection · The Beverly Hills Hotel
   https://dc-careers.talent-soft.com/job/job-director-of-operations-i-c-rooms-division_6701.aspx
 - Director of Hotel Operations — Marriott (luxury brands) · The St. Regis Abu Dhabi, Abu dhabi, United Arab Emirates
@@ -170,7 +182,7 @@ Luxury hotel roles for Viviana — 2026-12-22
 - Director, Operations Finance EAPAC - Six Senses - Thailand based — Six Senses (IHG) · Thailand
   https://fa-evax-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172694
 
-## Director of Sales & Marketing (63)
+## Director of Sales & Marketing (65)
 - Directeur Commercial (F/H) — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Sofitel Agadir Thalassa sea & spa, Agadir, Morocco
   https://careers.accor.com/global/en/job/directeur-commercial-f-h-in-sofitel-agadir-thalassa-sea-and-spa-agadir-morocco-jid-116584
 - Director of Sales — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Fairmont Dallas, Dallas, United States
@@ -179,6 +191,8 @@ Luxury hotel roles for Viviana — 2026-12-22
   https://careers.accor.com/global/en/job/director-of-sales-in-raffles-bali-kuta-selatan-indonesia-jid-121269
 - Director of Sales & Marketing — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Fairmont Orchid - Hawaii, Kohala Coast, United States
   https://careers.accor.com/global/en/job/director-of-sales-and-marketing-in-fairmont-orchid-hawaii-kohala-coast-united-states-jid-111058
+- Director of Sales - Sofitel Cairo Downtown Nile — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Sofitel Cairo Downtown Nile, Cairo, Egypt
+  https://careers.accor.com/global/en/job/director-of-sales-sofitel-cairo-downtown-nile-in-sofitel-cairo-downtown-nile-cairo-egypt-jid-121315
 - Director of Sales and Marketing — Accor (Sofitel, Raffles, Fairmont, Orient Express) · FAIRMONT AL KHOBAR, Al Kkhobar, Saudi Arabia
   https://careers.accor.com/global/en/job/director-of-sales-and-marketing-in-fairmont-al-khobar-al-kkhobar-saudi-arabia-jid-121212
 - Director of Sales — Auberge Collection · Shell Bay Club & Resort · Hallandale Beach, FL, United States
@@ -271,6 +285,8 @@ Luxury hotel roles for Viviana — 2026-12-22
   https://careers.marriott.com/multi-property-director-of-sales-the-ritz-carlton-bangkok/job/P1-7745561-0
 - Multi-Property Director of Sales – Leisure — Marriott (luxury brands) · JW Marriott Marquis Hotel Dubai, Dubai, United Arab Emirates
   https://careers.marriott.com/multi-property-director-of-sales-leisure/job/P1-7602759-0
+- Senior Director of Sales - The Athenee Hotel a Luxury Collection Hotel Bangkok — Marriott (luxury brands) · The Athenee Hotel a Luxury Collection Hotel Bangkok, Bangkok, East Java, Thailand
+  https://careers.marriott.com/senior-director-of-sales-the-athenee-hotel-a-luxury-collection-hotel-bangkok/job/P1-7992839-0
 - Director of Commercial — Rosewood · Japan · Rosewood Miyakojima
   https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Miyakojima-Okinawa-Japan-RWMYA-Director-of-Commercial/432273
 - Director of Commercial — Rosewood · Hong Kong SAR · Hong Kong Golf and Tennis Academy
@@ -299,21 +315,21 @@ Luxury hotel roles for Viviana — 2026-12-22
   https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/222125
 
 ---
-Marriott (luxury brands): 307 listings checked, 61 matching
-Four Seasons: 21 listings checked, 13 matching
-Rosewood: 179 listings checked, 10 matching
+Marriott (luxury brands): 314 listings checked, 64 matching
+Four Seasons: 19 listings checked, 13 matching
+Rosewood: 182 listings checked, 11 matching
 Accor (Sofitel, Raffles, Fairmont, Orient Express): 31 listings checked, 20 matching
-Relais & Chateaux: 696 listings checked, 3 matching
+Relais & Chateaux: 683 listings checked, 2 matching
 Six Senses (IHG): 201 listings checked, 5 matching
 Regent (IHG): 68 listings checked, 0 matching
 Mandarin Oriental: could not check today (HTTPError: 403 Client Error: Forbidden for url: https://careers.mandarinoriental.com/sitemap.xml)
-The Peninsula: 97 listings checked, 2 matching
-Belmond: could not check today (HTTPError: 429 Client Error: Too Many Requests for url: https://apply.workable.com/api/v3/accounts/belmond-uk-ltd/jobs)
-Auberge Collection: 511 listings checked, 3 matching
-Dorchester Collection: 197 listings checked, 1 matching
+The Peninsula: 94 listings checked, 2 matching
+Belmond: 398 listings checked, 2 matching
+Auberge Collection: 512 listings checked, 3 matching
+Dorchester Collection: 195 listings checked, 1 matching
 Oetker Collection: 100 listings checked, 0 matching
-Cheval Blanc (LVMH): 79 listings checked, 0 matching
-Kempinski: 218 listings checked, 8 matching
-Waldorf Astoria (Hilton): 379 listings checked, 8 matching
+Cheval Blanc (LVMH): 75 listings checked, 0 matching
+Kempinski: 225 listings checked, 9 matching
+Waldorf Astoria (Hilton): 391 listings checked, 9 matching
 Conrad (Hilton): 308 listings checked, 6 matching
 LXR (Hilton): 32 listings checked, 1 matching
