@@ -80,6 +80,7 @@ exclude:
   - '\bmice\b'
   - '\bweddings?\b'
   - '\b(chop|steak)house\b'
+  - '\bboulud\b'
   - '\b(lounge|grill|kitchen|caf[eé]|brasserie|trattoria|pool)\b'
 
 sources:
