@@ -136,8 +136,9 @@ sources:
     must_contain: regent
 
   - name: Mandarin Oriental
-    type: mandarin_sitemap
-    sitemap: https://careers.mandarinoriental.com/sitemap.xml
+    type: mandarin_feed
+    base_url: https://careers.mandarinoriental.com
+    workable_widget: mandarin-oriental-hotels
 
   - name: The Peninsula
     type: successfactors_rmk

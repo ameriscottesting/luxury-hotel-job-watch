@@ -19,7 +19,7 @@ ADAPTERS = {
     "phenom_sitemap": phenom.fetch,
     "pinpoint": pinpoint.fetch,
     "lvmh": lvmh.fetch,
-    "mandarin_sitemap": mandarin.fetch,
+    "mandarin_feed": mandarin.fetch,
     "successfactors_rmk": successfactors.fetch,
     "talentsoft": talentsoft.fetch,
 }
