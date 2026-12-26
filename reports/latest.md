@@ -1,38 +1,18 @@
-Luxury hotel roles for Viviana — 2026-12-25
+Luxury hotel roles for Viviana — 2026-12-26
 
 # New since yesterday
 
-## General Manager (2)
-- General Manager - ILÓY and ILÓY Grab & Go — Mandarin Oriental · Mandarin Oriental, Makati, Manila, Manila, Philippines
-  https://apply.workable.com/j/36BA39689A
-- General Manager - Sheraton Grande Sukhumvit, a Luxury Collection Hotel, Bangkok — Marriott (luxury brands) · Sheraton Grande Sukhumvit a Luxury Collection Hotel Bangkok, Bangkok, Bangkok, Thailand
-  https://careers.marriott.com/general-manager-sheraton-grande-sukhumvit-a-luxury-collection-hotel-bangkok/job/P1-8025043-0
+## General Manager (1)
+- General Manager - Fairmont Breakers Long Beach — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Fairmont Breakers Long Beach, Long Beach, United States
+  https://careers.accor.com/global/en/job/general-manager-fairmont-breakers-long-beach-in-fairmont-breakers-long-beach-long-beach-united-sta-jid-121648
 
-## Hotel Manager (2)
-- Hotel Manager — Mandarin Oriental · Emirates Palace Mandarin Oriental, Abu Dhabi, Abu Dhabi, United Arab Emirates
-  https://apply.workable.com/j/2DBF7CB321
-- Hotel Manager — Mandarin Oriental · Mandarin Oriental Bosphorus, Istanbul, Istanbul, Turkey
-  https://apply.workable.com/j/1C260EDEA0
+## Director of Sales & Marketing (1)
+- Director of Sales — Four Seasons · Four Seasons Tunis, Tunis, Tunisia
+  https://careers.fourseasons.com/us/en/job/REQ10402115/Director-of-Sales
 
-## Director of Sales & Marketing (7)
-- Commercial Director Four Seasons Hotel and Private Residences New Cairo Capital at Madinaty — Four Seasons
-  https://careers.fourseasons.com/us/en/job/REQ10401805/Commercial-Director-Four-Seasons-Hotel-and-Private-Residences-New-Cairo-Capital-at-Madinaty
-- Director of Sales & Marketing 市场销售总监 — Kempinski · Kempinski Hotel Jinan · China - Jinan
-  https://kempinski.pinpointhq.com/en/postings/6dfbf0ac-eba0-42f9-96ea-5f9c93b56062
-- Director of Commercial Strategy — Mandarin Oriental · Mandarin Oriental Cristallo, Cortina, Cortina d'Ampezzo, Italy
-  https://apply.workable.com/j/8F5721EEFD
-- Director of Commercial Strategy — Mandarin Oriental · Mandarin Oriental, Maldives, Maldives, Maldives
-  https://apply.workable.com/j/C16601F5C4
-- Director of Sales — Mandarin Oriental · Mandarin Oriental, Bodrum​, Bodrum, Turkey
-  https://apply.workable.com/j/7119C03016
-- Director of Sales — Mandarin Oriental · Mandarin Oriental, Rome, Rome, Italy
-  https://apply.workable.com/j/77DE5676D7
-- Director of Sales （営業部長） — Marriott (luxury brands) · The Ritz-Carlton Fukuoka, Fukuoka, Fukuoka, Japan
-  https://careers.marriott.com/director-of-sales-営業部長/job/P1-8024329-0
+# Still open from earlier (143)
 
-# Still open from earlier (136)
-
-## General Manager (36)
+## General Manager (38)
 - Cluster General Manager - Sofitel London St James & Sofitel Legend The Grand Amsterdam — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Sofitel London St James Hotel, London, United Kingdom
   https://careers.accor.com/global/en/job/cluster-general-manager-sofitel-london-st-james-and-sofitel-legend-the-grand-amsterdam-in-sofitel-london-st-james-hotel-london-united-kingdo-jid-120664
 - General Manager - Fairmont Le Chateau Frontenac — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Fairmont Le Château Frontenac, Québec City, Canada
@@ -65,10 +45,14 @@ Luxury hotel roles for Viviana — 2026-12-25
   https://kempinski.pinpointhq.com/en/postings/e9ff9202-bca6-4403-84fc-0456a53bb1e4
 - General Manager - Kempinski Hotel Suzhou, China — Kempinski · Kempinski Hotel Suzhou · China - Suzhou
   https://kempinski.pinpointhq.com/en/postings/ee146695-fce8-445d-b8f8-3e17bf522592
+- General Manager - ILÓY and ILÓY Grab & Go — Mandarin Oriental · Mandarin Oriental, Makati, Manila, Manila, Philippines
+  https://apply.workable.com/j/36BA39689A
 - General Manager (co-located w/Residences), The St. Regis Chicago — Marriott (luxury brands) · The St. Regis Chicago, CHICAGO, Illinois, United States
   https://careers.marriott.com/general-manager-co-located-w-residences-the-st-regis-chicago/job/P1-7957398-0
 - General Manager -  Excelsior Hotel Gallia a Luxury Collection Hotel Milan — Marriott (luxury brands) · Excelsior Hotel Gallia a Luxury Collection Hotel Milan, Milan, Milano, Italy
   https://careers.marriott.com/general-manager-excelsior-hotel-gallia-a-luxury-collection-hotel-milan/job/P1-7441751-0
+- General Manager - Sheraton Grande Sukhumvit, a Luxury Collection Hotel, Bangkok — Marriott (luxury brands) · Sheraton Grande Sukhumvit a Luxury Collection Hotel Bangkok, Bangkok, Bangkok, Thailand
+  https://careers.marriott.com/general-manager-sheraton-grande-sukhumvit-a-luxury-collection-hotel-bangkok/job/P1-8025043-0
 - General Manager - The Ritz Carlton Berlin — Marriott (luxury brands) · The Ritz-Carlton Berlin, Berlin, Berlin, Germany
   https://careers.marriott.com/general-manager-the-ritz-carlton-berlin/job/P1-7412256-0
 - General Manager - W Osaka — Marriott (luxury brands) · W Osaka, Osaka, Osaka-Fu, Japan
@@ -106,7 +90,7 @@ Luxury hotel roles for Viviana — 2026-12-25
 - General Manager, Lex Yard - Waldorf Astoria New York — Waldorf Astoria (Hilton) · New York City, NY, United States
   https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/235990
 
-## Hotel Manager (29)
+## Hotel Manager (30)
 - Hotel Manager — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Fairmont Royal Palm Marrakech, Marrakesh, Morocco
   https://careers.accor.com/global/en/job/hotel-manager-in-fairmont-royal-palm-marrakech-marrakesh-morocco-jid-115232
 - Hotel Manager — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Fairmont Hotel Vancouver, Vancouver, Canada
@@ -137,6 +121,10 @@ Luxury hotel roles for Viviana — 2026-12-25
   https://kempinski.pinpointhq.com/en/postings/bee74468-1755-4874-a8b0-209b6bcb0b89
 - Hotel Manager — Mandarin Oriental · Mandarin Oriental Hyde Park, London, United Kingdom
   https://mandarinoriental.wd3.myworkdayjobs.com/MO/job/Mandarin-Oriental-Hyde-Park-London/Hotel-Manager_JR-06188-2
+- Hotel Manager — Mandarin Oriental · Emirates Palace Mandarin Oriental, Abu Dhabi, Abu Dhabi, United Arab Emirates
+  https://apply.workable.com/j/2DBF7CB321
+- Hotel Manager — Mandarin Oriental · Mandarin Oriental Bosphorus, Istanbul, Istanbul, Turkey
+  https://apply.workable.com/j/1C260EDEA0
 - Hotel Manager — Marriott (luxury brands) · Houston, Texas, USA
   https://careers.marriott.com/hotel-manager/job/45A1BA7EF5D628654C4340CD46049E8F
 - Hotel Manager — Marriott (luxury brands) · The St. Regis Baku, Baku, Azerbaijan
@@ -151,14 +139,12 @@ Luxury hotel roles for Viviana — 2026-12-25
   https://careers.marriott.com/hotel-manager-w-sardinia/job/P1-6324678-0
 - Resort Manager — Marriott (luxury brands) · The Ritz-Carlton Maldives Fari Islands, Male, Maldives
   https://careers.marriott.com/resort-manager/job/P1-7790800-0
-- Directeur d'Hôtel (H/F) — Relais & Chateaux · Hauts de Sancerre · Sancerre, Centre-Val de Loire, France
-  https://jobs.smartrecruiters.com/RelaisChateaux/744000168042209
 - Hotel Manager — Rosewood · Italy · Rosewood Rome
   https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Rome-Italy-RWROM-Hotel-Manager/431974
-- Hotel Manager — Rosewood · Spain · Rosewood Villa Magna
-  https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Madrid-Madrid-Spain-RWVMM-Hotel-Manager/429717
 - Hotel Manager — Rosewood · United Kingdom · Rosewood London
   https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/London-United-Kingdom-of-Great-Britain-and-Northern-Ireland-Hotel-Manager/432297
+- Hotel Manager — Rosewood · Spain · Rosewood Villa Magna
+  https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Madrid-Madrid-Spain-RWVMM-Hotel-Manager/429717
 - Hotel Manager — Rosewood · United States of America · The Carlyle, A Rosewood Hotel
   https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/New-York-RWCAR-Hotel-Manager/432446
 - Resort Manager — Rosewood · United States of America · Rosewood Miramar Beach
@@ -186,15 +172,13 @@ Luxury hotel roles for Viviana — 2026-12-25
 - Director, Operations Finance EAPAC - Six Senses - Thailand based — Six Senses (IHG) · Thailand
   https://fa-evax-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172694
 
-## Director of Sales & Marketing (62)
+## Director of Sales & Marketing (66)
 - Directeur Commercial (F/H) — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Sofitel Agadir Thalassa sea & spa, Agadir, Morocco
   https://careers.accor.com/global/en/job/directeur-commercial-f-h-in-sofitel-agadir-thalassa-sea-and-spa-agadir-morocco-jid-116584
 - Director of Sales — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Fairmont Dallas, Dallas, United States
   https://careers.accor.com/global/en/job/director-of-sales-in-fairmont-dallas-dallas-united-states-jid-115149
 - Director of Sales — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Raffles Bali, Kuta Selatan, Indonesia
   https://careers.accor.com/global/en/job/director-of-sales-in-raffles-bali-kuta-selatan-indonesia-jid-121269
-- Director of Sales & Marketing — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Fairmont Orchid - Hawaii, Kohala Coast, United States
-  https://careers.accor.com/global/en/job/director-of-sales-and-marketing-in-fairmont-orchid-hawaii-kohala-coast-united-states-jid-111058
 - Director of Sales - Sofitel Cairo Downtown Nile — Accor (Sofitel, Raffles, Fairmont, Orient Express) · Sofitel Cairo Downtown Nile, Cairo, Egypt
   https://careers.accor.com/global/en/job/director-of-sales-sofitel-cairo-downtown-nile-in-sofitel-cairo-downtown-nile-cairo-egypt-jid-121315
 - Director of Sales and Marketing — Accor (Sofitel, Raffles, Fairmont, Orient Express) · FAIRMONT AL KHOBAR, Al Kkhobar, Saudi Arabia
@@ -211,6 +195,8 @@ Luxury hotel roles for Viviana — 2026-12-25
   https://careers.fourseasons.com/us/en/job/REQ10384539/Area-Commercial-Director-Greater-China
 - Commercial Director - Four Seasons Hotel Luxor, Egypt — Four Seasons · Four Seasons Luxor, Egypt
   https://careers.fourseasons.com/us/en/job/REQ10397377/Commercial-Director-Four-Seasons-Hotel-Luxor-Egypt
+- Commercial Director Four Seasons Hotel and Private Residences New Cairo Capital at Madinaty — Four Seasons
+  https://careers.fourseasons.com/us/en/job/REQ10401805/Commercial-Director-Four-Seasons-Hotel-and-Private-Residences-New-Cairo-Capital-at-Madinaty
 - Director of Sales — Four Seasons · Four Seasons Hotel Jakarta at Capital Place, Jakarta, Indonesia
   https://careers.fourseasons.com/us/en/job/REQ10396378/Director-of-Sales
 - Director of Sales — Four Seasons · Four Seasons Budapest, Budapest, Hungary
@@ -219,18 +205,16 @@ Luxury hotel roles for Viviana — 2026-12-25
   https://careers.fourseasons.com/us/en/job/REQ10384553/Director-of-Sales
 - Director of Sales — Four Seasons · Four Seasons Boston, Boston, United States of America
   https://careers.fourseasons.com/us/en/job/REQ10392162/Director-of-Sales
-- Director of Sales — Four Seasons
-  https://careers.fourseasons.com/us/en/job/REQ10401162/Director-of-Sales
 - Director of Sales — Four Seasons · Four Seasons Fort Lauderdale, Fort Lauderdale, United States of America
   https://careers.fourseasons.com/us/en/job/REQ10396999/Director-of-Sales
-- Director of Sales - Resort Okinawa — Four Seasons · Four Seasons Okinawa, Okinawa, Japan
-  https://careers.fourseasons.com/us/en/job/REQ10392032/Director-of-Sales-Resort-Okinawa
 - Senior Commercial Director — Four Seasons · Four Seasons Bosphorus, Istanbul, Türkiye
   https://careers.fourseasons.com/us/en/job/REQ10397212/Senior-Commercial-Director
 - Director of Sales — Kempinski · Kempinski Hotel Mall of the Emirates · United Arab Emirates - Dubai
   https://kempinski.pinpointhq.com/en/postings/772f773c-246e-4d9c-b7eb-e175b0ab6f07
 - Director of Sales & Marketing — Kempinski · Villa Rosa Kempinski · Kenya - Nairobi
   https://kempinski.pinpointhq.com/en/postings/58262d1b-b5ca-420b-9851-06304c72532b
+- Director of Sales & Marketing 市场销售总监 — Kempinski · Kempinski Hotel Jinan · China - Jinan
+  https://kempinski.pinpointhq.com/en/postings/6dfbf0ac-eba0-42f9-96ea-5f9c93b56062
 - Director of Sales (HOD) — Kempinski · Kempinski Hotel & Residences Palm Jumeirah · United Arab Emirates - Dubai
   https://kempinski.pinpointhq.com/en/postings/7fdee5ce-5e6c-4d0f-9088-f8b240276fef
 - Global Director of Sales, North America (Luxury Leisure; East Coast USA & Canada) — Kempinski · Remote · New York
@@ -239,6 +223,14 @@ Luxury hotel roles for Viviana — 2026-12-25
   https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/219491
 - Director of Commercial Strategy — Mandarin Oriental · Mandarin Oriental, Jakarta, Indonesia
   https://mandarinoriental.wd3.myworkdayjobs.com/MO/job/Mandarin-Oriental-Jakarta/Director-of-Commercial-Strategy_JR-06109-1
+- Director of Commercial Strategy — Mandarin Oriental · Mandarin Oriental Cristallo, Cortina, Cortina d'Ampezzo, Italy
+  https://apply.workable.com/j/8F5721EEFD
+- Director of Commercial Strategy — Mandarin Oriental · Mandarin Oriental, Maldives, Maldives, Maldives
+  https://apply.workable.com/j/C16601F5C4
+- Director of Sales — Mandarin Oriental · Mandarin Oriental, Bodrum​, Bodrum, Turkey
+  https://apply.workable.com/j/7119C03016
+- Director of Sales — Mandarin Oriental · Mandarin Oriental, Rome, Rome, Italy
+  https://apply.workable.com/j/77DE5676D7
 - Cluster Director of Sales & Marketing - Ventive Hotels, Pune — Marriott (luxury brands) · The Ritz-Carlton Pune, Pune, Maharashtra, India
   https://careers.marriott.com/cluster-director-of-sales-marketing-ventive-hotels-pune/job/P1-7636251-0
 - Director Of Sales — Marriott (luxury brands) · St. Regis Hotels Delhi NCR India, New Delhi, India
@@ -277,6 +269,8 @@ Luxury hotel roles for Viviana — 2026-12-25
   https://careers.marriott.com/director-of-sales-and-marketing/job/P1-7474381-0
 - Director of Sales and Marketing - The Reykjavik EDITION — Marriott (luxury brands) · The Reykjavik EDITION, Reykjavik, Iceland
   https://careers.marriott.com/director-of-sales-and-marketing-the-reykjavik-edition/job/P1-7703195-0
+- Director of Sales （営業部長） — Marriott (luxury brands) · The Ritz-Carlton Fukuoka, Fukuoka, Fukuoka, Japan
+  https://careers.marriott.com/director-of-sales-営業部長/job/P1-8024329-0
 - Director of Sales, W Sardinia — Marriott (luxury brands) · W Sardinia - Poltu Quatu, Arzachena, Sassari, Italy
   https://careers.marriott.com/director-of-sales-w-sardinia/job/P1-7075871-0
 - Director, Sales & Marketing — Marriott (luxury brands) · The St. Regis Macao, Macau, China
@@ -313,21 +307,21 @@ Luxury hotel roles for Viviana — 2026-12-25
   https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/222125
 
 ---
-Marriott (luxury brands): 253 listings checked, 53 matching
-Four Seasons: 19 listings checked, 14 matching
+Marriott (luxury brands): 251 listings checked, 53 matching
+Four Seasons: 17 listings checked, 13 matching
 Rosewood: 183 listings checked, 11 matching
 Accor (Sofitel, Raffles, Fairmont, Orient Express): 31 listings checked, 20 matching
-Relais & Chateaux: 673 listings checked, 2 matching
+Relais & Chateaux: 660 listings checked, 1 matching
 Six Senses (IHG): 196 listings checked, 5 matching
 Regent (IHG): 68 listings checked, 0 matching
 Mandarin Oriental: 580 listings checked, 9 matching
 The Peninsula: 96 listings checked, 2 matching
-Belmond: 398 listings checked, 2 matching
+Belmond: 397 listings checked, 2 matching
 Auberge Collection: 511 listings checked, 3 matching
 Dorchester Collection: 198 listings checked, 1 matching
 Oetker Collection: 100 listings checked, 0 matching
-Cheval Blanc (LVMH): 74 listings checked, 0 matching
-Kempinski: 220 listings checked, 10 matching
-Waldorf Astoria (Hilton): 400 listings checked, 7 matching
-Conrad (Hilton): 316 listings checked, 7 matching
+Cheval Blanc (LVMH): 73 listings checked, 0 matching
+Kempinski: 219 listings checked, 10 matching
+Waldorf Astoria (Hilton): 401 listings checked, 7 matching
+Conrad (Hilton): 318 listings checked, 7 matching
 LXR (Hilton): 23 listings checked, 1 matching
