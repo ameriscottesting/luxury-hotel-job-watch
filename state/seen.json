@@ -1,5 +1,5 @@
 {
- "last_sent": "2026-12-30",
+ "last_sent": "2026-12-31",
  "sources": {
   "Accor (Sofitel, Raffles, Fairmont, Orient Express)": {
    "cache": {
@@ -69,6 +69,11 @@
       "posted": "2026-12-28",
       "title": "General Manager - WAKA & REUNION Restaurant"
      },
+     "111433": {
+      "location": "Novotel Melbourne on Collins, Melbourne, Australia",
+      "posted": "2026-11-29",
+      "title": "General Manager | Novotel Melbourne on Collins"
+     },
      "111564": {
       "location": "Fairmont Chateau Lake Louise, Lake Louise, Canada",
       "posted": "2026-12-10",
@@ -78,11 +83,6 @@
       "location": "Movenpick Resort Al Marjan Island, Ras Al-Khaimah, United Arab Emirates",
       "posted": "2026-09-29",
       "title": "Restaurant General Manager - ULA Beach RAK"
-     },
-     "112063": {
-      "location": "NOVOTEL GALATI, Galați, Romania",
-      "posted": "2026-12-10",
-      "title": "General Manager Novotel Galati"
      },
      "113158": {
       "location": "EMBLEMS ELATOS RESORT & SPA, Parnassos, Greece",
@@ -208,6 +208,11 @@
       "location": "Pullman Auckland Airport, Auckland, New Zealand",
       "posted": "2026-11-08",
       "title": "Commercial Director"
+     },
+     "116906": {
+      "location": "Pullman La Pléiade Montpellier Centre, Montpellier, France",
+      "posted": "2026-12-30",
+      "title": "directeur d'hôtel H/F/X"
      },
      "116922": {
       "location": "HYDE MEXICO CITY REFORMA ANGEL, Mexico City, Mexico",
@@ -489,6 +494,16 @@
       "posted": "2026-12-30",
       "title": "Director of Sales & Marketing"
      },
+     "121996": {
+      "location": "GRAND MERCURE CHANDIGARH KAKRALI, Chandigarh, India",
+      "posted": "2026-12-30",
+      "title": "General Manager, Grand Mercure Chandigarh Kakrali"
+     },
+     "122007": {
+      "location": "Raffles Seychelles, Baie Ste Anne, Seychelles",
+      "posted": "2026-12-30",
+      "title": "Resort Manager"
+     },
      "25638": {
       "location": "Pullman Bandung Grand Central, Bandung, Indonesia",
       "posted": "2026-10-01",
@@ -531,7 +546,7 @@
      "brand": "Fairmont",
      "first_seen": "2026-12-14",
      "id": "111058",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Fairmont Orchid - Hawaii, Kohala Coast, United States",
      "posted": "2026-12-28",
      "role": "Director of Sales & Marketing",
@@ -543,7 +558,7 @@
      "brand": "Emblems",
      "first_seen": "2026-12-14",
      "id": "113158",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "EMBLEMS ELATOS RESORT & SPA, Parnassos, Greece",
      "posted": "2026-10-08",
      "role": "General Manager",
@@ -555,7 +570,7 @@
      "brand": "Fairmont",
      "first_seen": "2026-12-14",
      "id": "115149",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Fairmont Dallas, Dallas, United States",
      "posted": "2026-10-24",
      "role": "Director of Sales & Marketing",
@@ -567,7 +582,7 @@
      "brand": "Raffles",
      "first_seen": "2026-12-14",
      "id": "115228",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Raffles Boston, Boston, United States",
      "posted": "2026-10-21",
      "role": "General Manager",
@@ -579,7 +594,7 @@
      "brand": "Fairmont",
      "first_seen": "2026-12-14",
      "id": "115232",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Fairmont Royal Palm Marrakech, Marrakesh, Morocco",
      "posted": "2026-10-19",
      "role": "Hotel Manager",
@@ -591,7 +606,7 @@
      "brand": "Fairmont",
      "first_seen": "2026-12-14",
      "id": "115234",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "FAIRMONT RESIDENCES FAIRMONT CITYSTARS SHARM EL SHEIKH RESID, Sharm El-Sheikh, Egypt",
      "posted": "2026-10-19",
      "role": "General Manager",
@@ -603,7 +618,7 @@
      "brand": "Fairmont",
      "first_seen": "2026-12-14",
      "id": "115235",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Fairmont Hotel Vancouver, Vancouver, Canada",
      "posted": "2026-11-13",
      "role": "Hotel Manager",
@@ -615,7 +630,7 @@
      "brand": "Fairmont",
      "first_seen": "2026-12-14",
      "id": "115248",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Fairmont Le Château Frontenac, Québec City, Canada",
      "posted": "2026-10-26",
      "role": "General Manager",
@@ -627,7 +642,7 @@
      "brand": "Sofitel",
      "first_seen": "2026-12-14",
      "id": "116584",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Sofitel Agadir Thalassa sea & spa, Agadir, Morocco",
      "posted": "2026-11-05",
      "role": "Director of Sales & Marketing",
@@ -651,7 +666,7 @@
      "brand": "Fairmont",
      "first_seen": "2026-12-14",
      "id": "118418",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Fairmont Mount Kenya Safari Club, Nanyuki, Kenya",
      "posted": "2026-12-01",
      "role": "Hotel Manager",
@@ -663,7 +678,7 @@
      "brand": "Fairmont",
      "first_seen": "2026-12-14",
      "id": "119190",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Fairmont Château Laurier, Ottawa, Canada",
      "posted": "2026-12-03",
      "role": "Hotel Manager",
@@ -687,7 +702,7 @@
      "brand": "Raffles",
      "first_seen": "2026-12-14",
      "id": "119849",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "RAFFLES RANTHAMBORE, Ranthambore, India",
      "posted": "2026-12-07",
      "role": "General Manager",
@@ -699,7 +714,7 @@
      "brand": "Fairmont",
      "first_seen": "2026-12-14",
      "id": "120526",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Fairmont Pacific Rim, Vancouver, Canada",
      "posted": "2026-12-11",
      "role": "Hotel Manager",
@@ -711,7 +726,7 @@
      "brand": "Sofitel",
      "first_seen": "2026-12-15",
      "id": "120664",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Sofitel London St James Hotel, London, United Kingdom",
      "posted": "2026-12-14",
      "role": "General Manager",
@@ -723,7 +738,7 @@
      "brand": "Fairmont",
      "first_seen": "2026-12-21",
      "id": "121212",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "FAIRMONT AL KHOBAR, Al Kkhobar, Saudi Arabia",
      "posted": "2026-12-20",
      "role": "Director of Sales & Marketing",
@@ -735,7 +750,7 @@
      "brand": "Fairmont",
      "first_seen": "2026-12-21",
      "id": "121226",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "FAIRMONT AL KHOBAR, Al Kkhobar, Saudi Arabia",
      "posted": "2026-12-20",
      "role": "Hotel Manager",
@@ -747,7 +762,7 @@
      "brand": "Raffles",
      "first_seen": "2026-12-21",
      "id": "121269",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Raffles Bali, Kuta Selatan, Indonesia",
      "posted": "2026-12-21",
      "role": "Director of Sales & Marketing",
@@ -759,7 +774,7 @@
      "brand": "Sofitel",
      "first_seen": "2026-12-22",
      "id": "121315",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Sofitel Cairo Downtown Nile, Cairo, Egypt",
      "posted": "2026-12-21",
      "role": "Director of Sales & Marketing",
@@ -771,7 +786,7 @@
      "brand": "Sofitel",
      "first_seen": "2026-12-23",
      "id": "121429",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Sofitel Dubai Downtown, Dubai, United Arab Emirates",
      "posted": "2026-12-29",
      "role": "Director of Sales & Marketing",
@@ -783,7 +798,7 @@
      "brand": "Fairmont",
      "first_seen": "2026-12-24",
      "id": "121549",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Fairmont El San Juan Hotel, Carolina, Puerto Rico",
      "posted": "2026-12-23",
      "role": "General Manager",
@@ -795,7 +810,7 @@
      "brand": "Fairmont",
      "first_seen": "2026-12-26",
      "id": "121648",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Fairmont Breakers Long Beach, Long Beach, United States",
      "posted": "2026-12-25",
      "role": "General Manager",
@@ -803,11 +818,23 @@
      "title": "General Manager - Fairmont Breakers Long Beach",
      "url": "https://careers.accor.com/global/en/job/general-manager-fairmont-breakers-long-beach-in-fairmont-breakers-long-beach-long-beach-united-sta-jid-121648"
     },
+    "122007": {
+     "brand": "Raffles",
+     "first_seen": "2026-12-31",
+     "id": "122007",
+     "last_seen": "2026-12-31",
+     "location": "Raffles Seychelles, Baie Ste Anne, Seychelles",
+     "posted": "2026-12-30",
+     "role": "Hotel Manager",
+     "source": "Accor (Sofitel, Raffles, Fairmont, Orient Express)",
+     "title": "Resort Manager",
+     "url": "https://careers.accor.com/global/en/job/resort-manager-in-raffles-seychelles-baie-ste-anne-seychelles-jid-122007"
+    },
     "94841": {
      "brand": "Raffles",
      "first_seen": "2026-12-14",
      "id": "94841",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Makkah, Saudi Arabia",
      "posted": "2026-10-23",
      "role": "General Manager",
@@ -816,7 +843,7 @@
      "url": "https://careers.accor.com/global/en/job/managing-director-fairmont-raffles-swissotel-and-swissotel-al-maqam-makkah-in-makkah-saudi-arabia-jid-94841"
     }
    },
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "Auberge Collection": {
    "cache": {},
@@ -825,7 +852,7 @@
      "brand": "Shell Bay Club & Resort",
      "first_seen": "2026-12-14",
      "id": "744000162155259",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Shell Bay Club & Resort · Hallandale Beach, FL, United States",
      "posted": "2026-11-17",
      "role": "Director of Sales & Marketing",
@@ -837,7 +864,7 @@
      "brand": "Bishop's Lodge",
      "first_seen": "2026-12-14",
      "id": "744000166027862",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Bishop's Lodge · Santa Fe, NM, United States",
      "posted": "2026-12-08",
      "role": "Hotel Manager",
@@ -849,7 +876,7 @@
      "brand": "Mauna Lani",
      "first_seen": "2026-12-14",
      "id": "744000166547469",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Mauna Lani · Waimea, HI, United States",
      "posted": "2026-12-10",
      "role": "Hotel Manager",
@@ -861,7 +888,7 @@
      "brand": "Chileno Bay Resort",
      "first_seen": "2026-12-30",
      "id": "744000169270004",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Chileno Bay Resort · Cabo San Lucas, B.C.S., Mexico",
      "posted": "2026-12-29",
      "role": "General Manager",
@@ -870,7 +897,7 @@
      "url": "https://jobs.smartrecruiters.com/AubergeCollection/744000169270004"
     }
    },
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "Belmond": {
    "cache": {},
@@ -879,7 +906,7 @@
      "brand": "",
      "first_seen": "2026-12-14",
      "id": "2606A811D9",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Portofino, Italy",
      "posted": "2026-11-11",
      "role": "Hotel Manager",
@@ -891,21 +918,33 @@
      "brand": "",
      "first_seen": "2026-12-14",
      "id": "B5ADF1AA41",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "The Valley, Anguilla",
      "posted": "2026-11-30",
      "role": "Hotel Manager",
      "source": "Belmond",
      "title": "Resort Manager",
      "url": "https://apply.workable.com/belmond-uk-ltd/j/B5ADF1AA41/"
+    },
+    "C0902D949A": {
+     "brand": "",
+     "first_seen": "2026-12-31",
+     "id": "C0902D949A",
+     "last_seen": "2026-12-31",
+     "location": "Marigot, Saint Martin (French part)",
+     "posted": "2026-12-30",
+     "role": "Hotel Manager",
+     "source": "Belmond",
+     "title": "Hotel Manager",
+     "url": "https://apply.workable.com/belmond-uk-ltd/j/C0902D949A/"
     }
    },
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "Cheval Blanc (LVMH)": {
    "cache": {},
    "jobs": {},
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "Conrad (Hilton)": {
    "cache": {},
@@ -914,7 +953,7 @@
      "brand": "",
      "first_seen": "2026-12-15",
      "id": "221201",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Tulum, ROO, Mexico",
      "posted": "2026-12-10",
      "role": "General Manager",
@@ -926,7 +965,7 @@
      "brand": "",
      "first_seen": "2026-12-15",
      "id": "226933",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Bengaluru, Karnataka, India",
      "posted": "2026-10-14",
      "role": "Director of Sales & Marketing",
@@ -938,7 +977,7 @@
      "brand": "",
      "first_seen": "2026-12-15",
      "id": "228600",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Malaysia",
      "posted": "2026-11-24",
      "role": "General Manager",
@@ -950,7 +989,7 @@
      "brand": "",
      "first_seen": "2026-12-15",
      "id": "229098",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Los Angeles, CA, United States",
      "posted": "2026-10-28",
      "role": "General Manager",
@@ -962,7 +1001,7 @@
      "brand": "",
      "first_seen": "2026-12-15",
      "id": "229530",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Tokyo, Japan",
      "posted": "2026-11-01",
      "role": "Director of Sales & Marketing",
@@ -974,7 +1013,7 @@
      "brand": "",
      "first_seen": "2026-12-22",
      "id": "236109",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Pune, Maharashtra, India",
      "posted": "2026-12-21",
      "role": "General Manager",
@@ -986,7 +1025,7 @@
      "brand": "",
      "first_seen": "2026-12-24",
      "id": "236490",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Tulum, ROO, Mexico",
      "posted": "2026-12-23",
      "role": "Director of Sales & Marketing",
@@ -995,7 +1034,7 @@
      "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236490"
     }
    },
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "Dorchester Collection": {
    "cache": {},
@@ -1004,7 +1043,7 @@
      "brand": "The Beverly Hills Hotel",
      "first_seen": "2026-12-17",
      "id": "6701",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "The Beverly Hills Hotel",
      "posted": "",
      "role": "Director of Operations",
@@ -1013,59 +1052,24 @@
      "url": "https://dc-careers.talent-soft.com/job/job-director-of-operations-i-c-rooms-division_6701.aspx"
     }
    },
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "Four Seasons": {
    "cache": {
     "details": {
-     "REQ10384539": {
-      "location": "Four Seasons Corporate Office, Hong Kong, Hong Kong, Hong Kong",
-      "posted": "2026-12-14",
-      "title": "Area Commercial Director – Greater China"
-     },
      "REQ10384553": {
       "location": "Four Seasons Shenzhen, Shenzhen, China",
       "posted": "2026-12-12",
       "title": "Director of Sales"
-     },
-     "REQ10384569": {
-      "location": "Four Seasons Budapest, Budapest, Hungary",
-      "posted": "2026-12-01",
-      "title": "Director of Sales"
-     },
-     "REQ10385755": {
-      "location": "Four Seasons Budapest, Budapest, Hungary",
-      "posted": "2026-11-14",
-      "title": "Restaurant Manager"
      },
      "REQ10389649": {
       "location": "Four Seasons Hualalai, Kailua-Kona, United States of America",
       "posted": "2026-12-23",
       "title": "Restaurant General Manager - ULU"
      },
-     "REQ10392162": {
-      "location": "Four Seasons Boston, Boston, United States of America",
-      "posted": "2026-12-03",
-      "title": "Director of Sales"
-     },
      "REQ10392619": {
       "location": "Four Seasons Shenzhen, Shenzhen, China",
       "posted": "2026-11-29",
-      "title": "Assistant Director of Sales"
-     },
-     "REQ10395651": {
-      "location": "Property/Office",
-      "posted": "2026-12-11",
-      "title": "General Manager (Belize)"
-     },
-     "REQ10396378": {
-      "location": "Four Seasons Hotel Jakarta at Capital Place, Jakarta, Indonesia",
-      "posted": "2026-11-20",
-      "title": "Director of Sales"
-     },
-     "REQ10396419": {
-      "location": "Four Seasons Okinawa, Okinawa, Japan",
-      "posted": "2026-11-10",
       "title": "Assistant Director of Sales"
      },
      "REQ10397212": {
@@ -1088,20 +1092,25 @@
       "posted": "2026-12-28",
       "title": "Director of Sales"
      },
+     "REQ10401162": {
+      "location": "Four Seasons Johannesburg, Johannesburg, South Africa",
+      "posted": "2026-12-28",
+      "title": "Director of Sales"
+     },
      "REQ10401272": {
       "location": "",
       "posted": "",
       "title": "Associate Director of Sales India"
      },
-     "REQ10401805": {
+     "REQ10402277": {
       "location": "",
       "posted": "",
-      "title": "Commercial Director Four Seasons Hotel and Private Residences New Cairo Capital at Madinaty"
+      "title": "Restaurant General Manager The Shed"
      },
-     "REQ10402115": {
-      "location": "Four Seasons Tunis, Tunis, Tunisia",
-      "posted": "2026-12-26",
-      "title": "Director of Sales"
+     "REQ10402472": {
+      "location": "",
+      "posted": "",
+      "title": "Commercial Director"
      }
     }
    },
@@ -1122,7 +1131,7 @@
      "brand": "",
      "first_seen": "2026-12-15",
      "id": "REQ10384553",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Four Seasons Shenzhen, Shenzhen, China",
      "posted": "2026-12-12",
      "role": "Director of Sales & Marketing",
@@ -1230,7 +1239,7 @@
      "brand": "",
      "first_seen": "2026-12-15",
      "id": "REQ10397212",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Four Seasons Bosphorus, Istanbul, Türkiye",
      "posted": "2026-11-16",
      "role": "Director of Sales & Marketing",
@@ -1242,7 +1251,7 @@
      "brand": "",
      "first_seen": "2026-12-18",
      "id": "REQ10397377",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Four Seasons Luxor, Egypt",
      "posted": "2026-12-07",
      "role": "Director of Sales & Marketing",
@@ -1266,7 +1275,7 @@
      "brand": "",
      "first_seen": "2026-12-15",
      "id": "REQ10401100",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "",
      "posted": "",
      "role": "Hotel Manager",
@@ -1278,7 +1287,7 @@
      "brand": "",
      "first_seen": "2026-12-17",
      "id": "REQ10401147",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Four Seasons Scottsdale, Scottsdale, United States of America",
      "posted": "2026-12-28",
      "role": "Director of Sales & Marketing",
@@ -1290,9 +1299,9 @@
      "brand": "",
      "first_seen": "2026-12-15",
      "id": "REQ10401162",
-     "last_seen": "2026-12-28",
+     "last_seen": "2026-12-31",
      "location": "Four Seasons Johannesburg, Johannesburg, South Africa",
-     "posted": "2026-12-27",
+     "posted": "2026-12-28",
      "role": "Director of Sales & Marketing",
      "source": "Four Seasons",
      "title": "Director of Sales",
@@ -1333,9 +1342,21 @@
      "source": "Four Seasons",
      "title": "Director of Sales",
      "url": "https://careers.fourseasons.com/us/en/job/REQ10402115/Director-of-Sales"
+    },
+    "REQ10402472": {
+     "brand": "",
+     "first_seen": "2026-12-31",
+     "id": "REQ10402472",
+     "last_seen": "2026-12-31",
+     "location": "",
+     "posted": "",
+     "role": "Director of Sales & Marketing",
+     "source": "Four Seasons",
+     "title": "Commercial Director",
+     "url": "https://careers.fourseasons.com/us/en/job/REQ10402472/Commercial-Director"
     }
    },
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "Kempinski": {
    "cache": {},
@@ -1344,7 +1365,7 @@
      "brand": "Kempinski Hotel Mall of the Emirates",
      "first_seen": "2026-12-15",
      "id": "462084",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Kempinski Hotel Mall of the Emirates · United Arab Emirates - Dubai",
      "posted": "",
      "role": "Director of Sales & Marketing",
@@ -1356,7 +1377,7 @@
      "brand": "Kempinski Hotel Suzhou",
      "first_seen": "2026-12-15",
      "id": "543596",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Kempinski Hotel Suzhou · China - Suzhou",
      "posted": "",
      "role": "General Manager",
@@ -1368,7 +1389,7 @@
      "brand": "Kempinski Hotel Gold Coast City Accra",
      "first_seen": "2026-12-15",
      "id": "562028",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Kempinski Hotel Gold Coast City Accra · Ghana - Accra",
      "posted": "",
      "role": "Hotel Manager",
@@ -1380,7 +1401,7 @@
      "brand": "Kempinski Hotel Nanjing",
      "first_seen": "2026-12-15",
      "id": "575063",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Kempinski Hotel Nanjing · China - Nanjing",
      "posted": "",
      "role": "General Manager",
@@ -1392,7 +1413,7 @@
      "brand": "Kempinski Hotel & Residences Palm Jumeirah",
      "first_seen": "2026-12-23",
      "id": "581280",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Kempinski Hotel & Residences Palm Jumeirah · United Arab Emirates - Dubai",
      "posted": "",
      "role": "Director of Sales & Marketing",
@@ -1404,7 +1425,7 @@
      "brand": "Kempinski Longosa Lodge, Serengeti",
      "first_seen": "2026-12-15",
      "id": "607498",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Kempinski Longosa Lodge, Serengeti · Tanzania - Serengeti ",
      "posted": "",
      "role": "General Manager",
@@ -1416,7 +1437,7 @@
      "brand": "Kempinski Msasa Lodge, Lake Manyara",
      "first_seen": "2026-12-15",
      "id": "607507",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Kempinski Msasa Lodge, Lake Manyara · Tanzania - Manyara",
      "posted": "",
      "role": "Hotel Manager",
@@ -1428,7 +1449,7 @@
      "brand": "Villa Rosa Kempinski",
      "first_seen": "2026-12-17",
      "id": "618738",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Villa Rosa Kempinski · Kenya - Nairobi",
      "posted": "",
      "role": "Director of Sales & Marketing",
@@ -1440,7 +1461,7 @@
      "brand": "Remote",
      "first_seen": "2026-12-16",
      "id": "637323",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Remote · New York",
      "posted": "",
      "role": "Director of Sales & Marketing",
@@ -1452,7 +1473,7 @@
      "brand": "Kempinski Hotel Jinan",
      "first_seen": "2026-12-25",
      "id": "645955",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Kempinski Hotel Jinan · China - Jinan",
      "posted": "",
      "role": "Director of Sales & Marketing",
@@ -1461,7 +1482,7 @@
      "url": "https://kempinski.pinpointhq.com/en/postings/6dfbf0ac-eba0-42f9-96ea-5f9c93b56062"
     }
    },
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "LXR (Hilton)": {
    "cache": {},
@@ -1470,7 +1491,7 @@
      "brand": "",
      "first_seen": "2026-12-15",
      "id": "219491",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Phuket, Thailand",
      "posted": "2026-09-28",
      "role": "Director of Sales & Marketing",
@@ -1479,7 +1500,7 @@
      "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/219491"
     }
    },
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "Mandarin Oriental": {
    "cache": {
@@ -1547,7 +1568,7 @@
      "brand": "",
      "first_seen": "2026-12-24",
      "id": "JR-06109",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Mandarin Oriental, Jakarta, Indonesia",
      "posted": "2026-09-29",
      "role": "Director of Sales & Marketing",
@@ -1559,7 +1580,7 @@
      "brand": "",
      "first_seen": "2026-12-24",
      "id": "JR-06188",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Mandarin Oriental Hyde Park, London, United Kingdom",
      "posted": "2026-12-08",
      "role": "Hotel Manager",
@@ -1643,7 +1664,7 @@
      "brand": "",
      "first_seen": "2026-12-25",
      "id": "wk-1C260EDEA0",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Mandarin Oriental Bosphorus, Istanbul, Istanbul, Turkey",
      "posted": "2026-12-24",
      "role": "Hotel Manager",
@@ -1655,7 +1676,7 @@
      "brand": "",
      "first_seen": "2026-12-25",
      "id": "wk-2DBF7CB321",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Emirates Palace Mandarin Oriental, Abu Dhabi, Abu Dhabi, United Arab Emirates",
      "posted": "2026-12-24",
      "role": "Hotel Manager",
@@ -1667,7 +1688,7 @@
      "brand": "",
      "first_seen": "2026-12-25",
      "id": "wk-36BA39689A",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Mandarin Oriental, Makati, Manila, Manila, Philippines",
      "posted": "2026-12-24",
      "role": "General Manager",
@@ -1679,7 +1700,7 @@
      "brand": "",
      "first_seen": "2026-12-25",
      "id": "wk-7119C03016",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Mandarin Oriental, Bodrum​, Bodrum, Turkey",
      "posted": "2026-12-24",
      "role": "Director of Sales & Marketing",
@@ -1691,7 +1712,7 @@
      "brand": "",
      "first_seen": "2026-12-25",
      "id": "wk-77DE5676D7",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Mandarin Oriental, Rome, Rome, Italy",
      "posted": "2026-12-24",
      "role": "Director of Sales & Marketing",
@@ -1703,7 +1724,7 @@
      "brand": "",
      "first_seen": "2026-12-25",
      "id": "wk-8F5721EEFD",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Mandarin Oriental Cristallo, Cortina, Cortina d'Ampezzo, Italy",
      "posted": "2026-12-24",
      "role": "Director of Sales & Marketing",
@@ -1715,7 +1736,7 @@
      "brand": "",
      "first_seen": "2026-12-25",
      "id": "wk-C16601F5C4",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Mandarin Oriental, Maldives, Maldives, Maldives",
      "posted": "2026-12-24",
      "role": "Director of Sales & Marketing",
@@ -1724,7 +1745,7 @@
      "url": "https://apply.workable.com/j/C16601F5C4"
     }
    },
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "Marriott (luxury brands)": {
    "cache": {},
@@ -1961,7 +1982,7 @@
      "brand": "The Ritz-Carlton",
      "first_seen": "2026-12-14",
      "id": "P1-7636251-0",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "The Ritz-Carlton Pune, Pune, Maharashtra, India",
      "posted": "",
      "role": "Director of Sales & Marketing",
@@ -2021,7 +2042,7 @@
      "brand": "Luxury Collection",
      "first_seen": "2026-12-15",
      "id": "P1-7683198-0",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "The Sira a Luxury Collection Resort and Spa Lombok, Lombok, West Nusa Tenggara, Indonesia",
      "posted": "",
      "role": "Director of Operations",
@@ -2045,7 +2066,7 @@
      "brand": "Bulgari Hotels and Resorts",
      "first_seen": "2026-12-15",
      "id": "P1-7690151-0",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Bvlgari Hotel Milano, Milan, Italy",
      "posted": "",
      "role": "Director of Operations",
@@ -2141,7 +2162,7 @@
      "brand": "The Ritz-Carlton",
      "first_seen": "2026-12-15",
      "id": "P1-7737595-0",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "The Ritz-Carlton Royal Parks Marrakech, Marrakech, Morocco",
      "posted": "",
      "role": "Director of Operations",
@@ -2261,7 +2282,7 @@
      "brand": "The Ritz-Carlton",
      "first_seen": "2026-12-15",
      "id": "P1-7839035-0",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "The Ritz-Carlton Fort Lauderdale, FORT LAUDERDALE, Florida, United States",
      "posted": "",
      "role": "Director of Operations",
@@ -2297,7 +2318,7 @@
      "brand": "St. Regis",
      "first_seen": "2026-12-14",
      "id": "P1-7892785-0",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "St. Regis Hotels Delhi NCR India, New Delhi, India",
      "posted": "",
      "role": "Director of Sales & Marketing",
@@ -2417,7 +2438,7 @@
      "brand": "St. Regis",
      "first_seen": "2026-12-18",
      "id": "P1-7969091-0",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "The St. Regis Istanbul, Istanbul, Turkey",
      "posted": "",
      "role": "Director of Operations",
@@ -2501,7 +2522,7 @@
      "brand": "W Hotels",
      "first_seen": "2026-12-23",
      "id": "P1-8017701-0",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "W Hyderabad Hitec City, Hyderabad, Telangana, India",
      "posted": "",
      "role": "Director of Operations",
@@ -2570,17 +2591,17 @@
      "url": "https://careers.marriott.com/director-of-sales-marketing/job/P1-8040941-0"
     }
    },
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "Oetker Collection": {
    "cache": {},
    "jobs": {},
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "Regent (IHG)": {
    "cache": {},
    "jobs": {},
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "Relais & Chateaux": {
    "cache": {},
@@ -2589,7 +2610,7 @@
      "brand": "Blair Hill Inn",
      "first_seen": "2026-12-14",
      "id": "744000162068699",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Blair Hill Inn · Greenville, ME, United States",
      "posted": "2026-11-17",
      "role": "General Manager",
@@ -2634,7 +2655,7 @@
      "url": "https://jobs.smartrecruiters.com/RelaisChateaux/744000168042209"
     }
    },
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "Rosewood": {
    "cache": {},
@@ -2655,7 +2676,7 @@
      "brand": "",
      "first_seen": "2026-12-14",
      "id": "429717",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Spain · Rosewood Villa Magna",
      "posted": "",
      "role": "Hotel Manager",
@@ -2667,7 +2688,7 @@
      "brand": "",
      "first_seen": "2026-12-14",
      "id": "430760",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "United Kingdom · Rosewood London",
      "posted": "",
      "role": "Director of Sales & Marketing",
@@ -2691,7 +2712,7 @@
      "brand": "",
      "first_seen": "2026-12-30",
      "id": "431181",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Japan · Rosewood Miyakojima",
      "posted": "",
      "role": "Hotel Manager",
@@ -2703,7 +2724,7 @@
      "brand": "",
      "first_seen": "2026-12-14",
      "id": "431191",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Qatar · Rosewood Doha",
      "posted": "",
      "role": "Director of Sales & Marketing",
@@ -2715,7 +2736,7 @@
      "brand": "",
      "first_seen": "2026-12-14",
      "id": "431251",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Mexico · Rosewood Mayakoba",
      "posted": "",
      "role": "Hotel Manager",
@@ -2727,7 +2748,7 @@
      "brand": "",
      "first_seen": "2026-12-14",
      "id": "431974",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Italy · Rosewood Rome",
      "posted": "",
      "role": "Hotel Manager",
@@ -2739,7 +2760,7 @@
      "brand": "",
      "first_seen": "2026-12-14",
      "id": "432273",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Japan · Rosewood Miyakojima",
      "posted": "",
      "role": "Director of Sales & Marketing",
@@ -2751,7 +2772,7 @@
      "brand": "",
      "first_seen": "2026-12-14",
      "id": "432297",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "United Kingdom · Rosewood London",
      "posted": "",
      "role": "Hotel Manager",
@@ -2763,7 +2784,7 @@
      "brand": "",
      "first_seen": "2026-12-14",
      "id": "432446",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "United States of America · The Carlyle, A Rosewood Hotel",
      "posted": "",
      "role": "Hotel Manager",
@@ -2775,7 +2796,7 @@
      "brand": "",
      "first_seen": "2026-12-14",
      "id": "432635",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Hong Kong SAR · Hong Kong Golf and Tennis Academy",
      "posted": "",
      "role": "Director of Sales & Marketing",
@@ -2787,7 +2808,7 @@
      "brand": "",
      "first_seen": "2026-12-23",
      "id": "432960",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "New Zealand · Rosewood Matakauri",
      "posted": "",
      "role": "Director of Operations",
@@ -2796,7 +2817,7 @@
      "url": "https://careers.rosewoodhotelgroup.com/en_US/careers/FolderDetail/Director-of-Operations/432960"
     }
    },
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "Six Senses (IHG)": {
    "cache": {},
@@ -2805,7 +2826,7 @@
      "brand": "",
      "first_seen": "2026-12-14",
      "id": "158761",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Israel",
      "posted": "2026-11-10",
      "role": "General Manager",
@@ -2817,7 +2838,7 @@
      "brand": "",
      "first_seen": "2026-12-14",
      "id": "163911",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Oman",
      "posted": "2026-08-03",
      "role": "General Manager",
@@ -2829,7 +2850,7 @@
      "brand": "",
      "first_seen": "2026-12-14",
      "id": "168949",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Saudi Arabia",
      "posted": "2026-09-21",
      "role": "Director of Sales & Marketing",
@@ -2841,7 +2862,7 @@
      "brand": "",
      "first_seen": "2026-12-14",
      "id": "171592",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "FL, United States",
      "posted": "2026-12-10",
      "role": "Director of Sales & Marketing",
@@ -2853,7 +2874,7 @@
      "brand": "",
      "first_seen": "2026-12-15",
      "id": "172694",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Thailand",
      "posted": "2026-12-14",
      "role": "Director of Operations",
@@ -2862,7 +2883,7 @@
      "url": "https://fa-evax-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/172694"
     }
    },
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "The Peninsula": {
    "cache": {},
@@ -2871,7 +2892,7 @@
      "brand": "",
      "first_seen": "2026-12-14",
      "id": "1359731866",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "The Peninsula Tokyo, Tokyo",
      "posted": "",
      "role": "Director of Sales & Marketing",
@@ -2883,7 +2904,7 @@
      "brand": "",
      "first_seen": "2026-12-14",
      "id": "1365879766",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "The Peninsula Istanbul, Istanbul",
      "posted": "",
      "role": "Director of Sales & Marketing",
@@ -2895,7 +2916,7 @@
      "brand": "",
      "first_seen": "2026-12-30",
      "id": "1372174366",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "The Peninsula Tokyo, Tokyo",
      "posted": "",
      "role": "Director of Sales & Marketing",
@@ -2904,7 +2925,7 @@
      "url": "https://careers.hshgroup.com/ThePeninsula/job/Tokyo-Director-of-Sales-13/1372174366/"
     }
    },
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   },
   "Waldorf Astoria (Hilton)": {
    "cache": {},
@@ -2925,7 +2946,7 @@
      "brand": "",
      "first_seen": "2026-12-15",
      "id": "220067",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Viet Nam",
      "posted": "2026-08-24",
      "role": "General Manager",
@@ -2949,7 +2970,7 @@
      "brand": "",
      "first_seen": "2026-12-15",
      "id": "222315",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Osaka-Shi, Osaka, Japan",
      "posted": "2026-09-07",
      "role": "Director of Sales & Marketing",
@@ -2973,7 +2994,7 @@
      "brand": "",
      "first_seen": "2026-12-15",
      "id": "227080",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Bengaluru, Karnataka, India",
      "posted": "2026-10-21",
      "role": "Director of Sales & Marketing",
@@ -2997,7 +3018,7 @@
      "brand": "",
      "first_seen": "2026-12-16",
      "id": "235366",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Sydney, New South Wales, Australia",
      "posted": "2026-12-16",
      "role": "Director of Sales & Marketing",
@@ -3009,7 +3030,7 @@
      "brand": "",
      "first_seen": "2026-12-18",
      "id": "235797",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "Seychelles",
      "posted": "2026-12-17",
      "role": "General Manager",
@@ -3021,7 +3042,7 @@
      "brand": "",
      "first_seen": "2026-12-23",
      "id": "235990",
-     "last_seen": "2026-12-30",
+     "last_seen": "2026-12-31",
      "location": "New York City, NY, United States",
      "posted": "2026-12-22",
      "role": "General Manager",
@@ -3030,7 +3051,7 @@
      "url": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/235990"
     }
    },
-   "last_ok": "2026-12-30"
+   "last_ok": "2026-12-31"
   }
  }
 }
